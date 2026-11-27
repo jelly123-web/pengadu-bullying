@@ -1,0 +1,72 @@
+/* Apply the Guru BK dashboard visual theme to the Superadmin dashboard. */
+.admin-dashboard.guru-bk-dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 25px;
+  color: #536276;
+  background: #fff;
+  border-radius: 22px;
+}
+
+.admin-dashboard.guru-bk-dashboard .admin-welcome {
+  min-height: 185px;
+  padding: 34px 38px;
+  margin: 0;
+  border: 1px solid #fff;
+  border-radius: 24px;
+  background: linear-gradient(115deg, #e0f1e6, #e9edff 58%, #fce8e5) !important;
+  box-shadow: 0 8px 25px rgba(139,160,151,.08);
+}
+
+.admin-dashboard.guru-bk-dashboard .admin-welcome::before {
+  content: "";
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  right: 8%;
+  top: -125px;
+  border-radius: 50%;
+  background: rgba(255,255,255,.48);
+}
+
+.admin-dashboard.guru-bk-dashboard .admin-welcome .eyebrow { color: #83a38f !important; font-size: 10px; font-weight: 800; letter-spacing: 1.5px; }
+.admin-dashboard.guru-bk-dashboard .admin-welcome h1 { color: #496b5a !important; font-size: clamp(25px,3vw,35px); font-weight: 800; letter-spacing: -.8px; }
+.admin-dashboard.guru-bk-dashboard .admin-welcome p { color: #799485 !important; font-size: 13px; }
+
+.admin-dashboard.guru-bk-dashboard .admin-stat-grid { gap: 15px !important; margin: 0; }
+.admin-dashboard.guru-bk-dashboard .admin-stat-card {
+  min-height: 155px !important;
+  padding: 21px !important;
+  border: 1px solid rgba(255,255,255,.9) !important;
+  border-radius: 21px !important;
+  box-shadow: 0 6px 18px rgba(120,135,155,.055) !important;
+  animation: dreamyEnter .55s ease both;
+}
+.admin-dashboard.guru-bk-dashboard .admin-stat-card:nth-child(4n + 1) { background: linear-gradient(140deg,#e5e8ff,#f0efff) !important; }
+.admin-dashboard.guru-bk-dashboard .admin-stat-card:nth-child(4n + 2) { background: linear-gradient(140deg,#fff0d5,#fff6e8) !important; }
+.admin-dashboard.guru-bk-dashboard .admin-stat-card:nth-child(4n + 3) { background: linear-gradient(140deg,#d9f1e9,#edf8f3) !important; }
+.admin-dashboard.guru-bk-dashboard .admin-stat-card:nth-child(4n) { background: linear-gradient(140deg,#f9e0e5,#fff0ed) !important; }
+.admin-dashboard.guru-bk-dashboard .admin-stat-card > span:first-child { color: #758494 !important; font-size: 12px; }
+.admin-dashboard.guru-bk-dashboard .admin-stat-card b { color: #536276 !important; font-size: 32px; }
+.admin-dashboard.guru-bk-dashboard .admin-stat-card small { color: #98a3ae !important; font-size: 11px; }
+.admin-dashboard.guru-bk-dashboard .admin-stat-card .admin-stat-icon { display: none !important; }
+
+.admin-dashboard.guru-bk-dashboard .admin-section-heading h2 { color: #536276; font-size: 19px; font-weight: 800; }
+.admin-dashboard.guru-bk-dashboard .admin-panel { padding: 23px; border: 1px solid #f0f0ef; border-radius: 22px; background-color: #fff; box-shadow: 0 6px 22px rgba(120,135,155,.045); }
+.admin-dashboard.guru-bk-dashboard .admin-panel .panel-heading h3 { color: #536276; font-size: 16px; font-weight: 800; }
+.admin-dashboard.guru-bk-dashboard .admin-panel .panel-heading p { color: #9aa3ae; font-size: 11px; }
+.admin-dashboard.guru-bk-dashboard .admin-panel:nth-child(1) { background-image: radial-gradient(circle at 100% 0%,#f0efff 0,transparent 34%); }
+.admin-dashboard.guru-bk-dashboard .admin-panel:nth-child(2) { background-image: radial-gradient(circle at 100% 0%,#e5f4ed 0,transparent 34%); }
+.admin-dashboard.guru-bk-dashboard .admin-panel:nth-child(3) { background-image: radial-gradient(circle at 100% 0%,#fff0ed 0,transparent 34%); }
+.admin-dashboard.guru-bk-dashboard .admin-panel:nth-child(4) { background-image: radial-gradient(circle at 100% 0%,#fff4df 0,transparent 34%); }
+
+@media (max-width: 650px) {
+  .admin-dashboard.guru-bk-dashboard { gap: 18px; padding: 14px; }
+  .admin-dashboard.guru-bk-dashboard .admin-welcome { min-height: 155px; padding: 24px 21px; }
+  .admin-dashboard.guru-bk-dashboard .admin-panel { padding: 17px 13px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .admin-dashboard.guru-bk-dashboard *, .admin-dashboard.guru-bk-dashboard *::before, .admin-dashboard.guru-bk-dashboard *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}

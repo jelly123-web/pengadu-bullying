@@ -1,0 +1,11 @@
+{
+  "name": "ngadu-buli",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/start.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "pg": "^8.23.1"
+  }
+}

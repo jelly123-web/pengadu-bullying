@@ -1,0 +1,514 @@
+/* SahabatCare — pastel polish scoped to the class list page. */
+.manajemen-kelas-page {
+  --cm-text:#9f918a; --cm-heading:#88796f; --cm-muted:#b8aaa1; --cm-border:#f0eae4;
+  --cm-sage:#91b49a; --cm-sage-light:#e5f0e4; --cm-yellow:#fff1d5; --cm-yellow-dark:#b49a63;
+  --cm-blue:#e2edf5; --cm-blue-dark:#819fb4; --cm-coral:#f9e8e1; --cm-coral-dark:#c18f80;
+  color:var(--cm-text);
+}
+.manajemen-kelas-page .panel.admin-report-list {
+  overflow:hidden; padding:30px; border:1px solid #f1ebe7; border-radius:24px;
+  background:radial-gradient(circle at 100% 0%,rgba(229,240,228,.28),transparent 30%),#fff;
+  box-shadow:0 12px 35px rgba(154,137,122,.07);
+  animation:cmCardEnter .5s ease both;
+}
+.manajemen-kelas-page .panel.admin-report-list::before { display:none; }
+.manajemen-kelas-page .class-list-heading { align-items:center; margin-bottom:28px; }
+.manajemen-kelas-page .class-list-heading h2 { margin:7px 0; color:var(--cm-heading); font-size:25px; letter-spacing:-.6px; }
+.manajemen-kelas-page .class-list-heading p { color:#a99c93; font-size:12px; }
+.manajemen-kelas-page .class-list-kicker { display:inline-flex; align-items:center; gap:7px; color:#88a88e; font-size:10px; font-weight:800; letter-spacing:1.6px; }
+.manajemen-kelas-page .class-list-kicker::before { content:''; width:7px; height:7px; border-radius:50%; background:#a8c9aa; box-shadow:0 0 0 4px #edf5ec; animation:none; }
+.manajemen-kelas-page .class-filters { display:flex; gap:7px; width:fit-content; margin-top:15px; padding:5px; border-radius:13px; background:#f8f7f3; }
+.manajemen-kelas-page .class-filter { min-width:72px; padding:9px 16px; border:0; border-radius:9px; background:transparent; color:#a89b91; font-size:11px; font-weight:700; }
+.manajemen-kelas-page .class-filter.active { background:#fff; color:#78977d; box-shadow:0 3px 10px rgba(150,140,120,.09); }
+.manajemen-kelas-page .class-filter:hover { color:#78977d; background:#fff; }
+.manajemen-kelas-page .class-list-tools { gap:15px; }
+.manajemen-kelas-page .class-count { padding:9px 13px; border-color:#f0eae4; border-radius:11px; background:#fffefc; }
+.manajemen-kelas-page .class-count b { color:#829f86; }
+.manajemen-kelas-page .class-list-tools .primary-button { min-height:43px; padding:12px 19px; border-radius:12px; background:linear-gradient(120deg,#91b49a,#a9cbb0); box-shadow:0 5px 13px rgba(145,180,154,.16); font-size:11px; letter-spacing:.1px; }
+.manajemen-kelas-page .class-list-tools .primary-button:hover { transform:translateY(-3px); background:linear-gradient(120deg,#7fa78a,#91b9a6); box-shadow:0 8px 18px rgba(145,180,154,.23); }
+.manajemen-kelas-page .admin-table { border-collapse:separate; border-spacing:0 7px; white-space:nowrap; }
+.manajemen-kelas-page .admin-table thead { background:transparent; }
+.manajemen-kelas-page .admin-table thead th { padding:13px 15px; border:0; background:#f8f7f3; color:#a89c91; font-size:9px; letter-spacing:1px; }
+.manajemen-kelas-page .admin-table thead th:first-child { border-radius:11px 0 0 11px; }
+.manajemen-kelas-page .admin-table thead th:last-child { border-radius:0 11px 11px 0; }
+.manajemen-kelas-page .admin-table tbody td { padding:16px 15px; border-top:1px solid #f4f0ec; border-bottom:1px solid #f4f0ec; background:#fff; color:#988a81; font-size:11px; transition:background .25s ease; }
+.manajemen-kelas-page .admin-table tbody td:first-child { border-left:1px solid #f4f0ec; border-radius:13px 0 0 13px; }
+.manajemen-kelas-page .admin-table tbody td:last-child { border-right:1px solid #f4f0ec; border-radius:0 13px 13px 0; }
+.manajemen-kelas-page .admin-table tbody tr { animation:classRowEnter .45s ease both; transition:transform .25s ease; }
+.manajemen-kelas-page .admin-table tbody tr:hover { transform:translateY(-2px); }
+.manajemen-kelas-page .admin-table tbody tr:hover td { border-color:#e6eee3; background:#fcfdf9; }
+.manajemen-kelas-page .admin-table tbody tr:hover td:first-child { box-shadow:none; }
+.manajemen-kelas-page .level-badge { min-width:55px; padding:7px 12px; border:0; border-radius:8px; font-size:10px; letter-spacing:.3px; }
+.manajemen-kelas-page .level-smp { background:#e5f0e4; color:#78977d; }
+.manajemen-kelas-page .level-smk { background:#e2edf5; color:#819fb4; }
+.manajemen-kelas-page .announcement-state { padding:7px 11px; border-radius:8px; font-size:10px; }
+.manajemen-kelas-page .announcement-state.is-active { background:#eaf3e8; color:#829f86; }
+.manajemen-kelas-page .announcement-state.is-inactive { background:#f9e8e1; color:#c18f80; }
+.manajemen-kelas-page .announcement-state::before { box-shadow:none; animation:none!important; }
+.manajemen-kelas-page .report-row-actions { gap:7px; }
+.manajemen-kelas-page .icon-action { width:35px; height:35px; border:1px solid #eaf1e8; border-radius:11px; background:#f1f7ef; color:#82a58a; }
+.manajemen-kelas-page .icon-action svg { width:15px; height:15px; }
+.manajemen-kelas-page .icon-action:hover { border-color:#d2e5d2; background:#dfeede; transform:translateY(-3px) scale(1.04); }
+.manajemen-kelas-page .icon-action:nth-child(2) { border-color:#f5ebd2; background:#fff9ec; color:#b49a63; }
+.manajemen-kelas-page .icon-action:nth-child(2):hover { background:#fff1d5; }
+.manajemen-kelas-page .icon-action.danger-action { border-color:#f5e4dd; background:#fff5f1; color:#c18f80; }
+.manajemen-kelas-page .icon-action.danger-action:hover { background:#f9e8e1; }
+.manajemen-kelas-page .modal-backdrop { background:rgba(116,106,96,.3); backdrop-filter:blur(8px); }
+.manajemen-kelas-page .modal-card { width:min(510px,100%); max-width:510px; padding:30px; border:1px solid rgba(255,255,255,.8); border-radius:25px; background:radial-gradient(circle at 100% 0%,rgba(229,240,228,.35),transparent 32%),#fff; box-shadow:0 25px 75px rgba(120,103,91,.2); animation:classModalPop .38s cubic-bezier(.2,.8,.2,1) both; }
+.manajemen-kelas-page .modal-head { margin-bottom:27px; }
+.manajemen-kelas-page .modal-head h2 { color:#88796f; font-size:23px; letter-spacing:-.4px; }
+.manajemen-kelas-page .modal-head p { color:#a99c93; }
+.manajemen-kelas-page .modal-head .eyebrow { display:inline-block; margin-bottom:10px; padding:6px 10px; border-radius:7px; background:#eaf3e8; color:#829f86; }
+.manajemen-kelas-page .close-button { display:grid; width:37px; height:37px; place-items:center; padding:0; border:1px solid #f0eae4; border-radius:12px; background:#fff; color:#a99c93; line-height:1; }
+.manajemen-kelas-page .close-button:hover { background:#f9e8e1; color:#c18f80; transform:rotate(90deg); }
+.manajemen-kelas-page .form-grid { gap:20px; }
+.manajemen-kelas-page .form-grid label { margin-bottom:9px; color:#88796f; font-size:11px; font-weight:750; }
+.manajemen-kelas-page .form-grid input,.manajemen-kelas-page .form-grid select { min-height:47px; padding:12px 14px; border:1px solid #eee8e2; border-radius:12px; background:#fffefc; color:#88796f; font-size:12px; }
+.manajemen-kelas-page .form-grid input:hover,.manajemen-kelas-page .form-grid select:hover { border-color:#c9ddc9; }
+.manajemen-kelas-page .form-grid input:focus,.manajemen-kelas-page .form-grid select:focus { border-color:#91b49a; background:#fff; box-shadow:0 0 0 4px rgba(145,180,154,.12); }
+.manajemen-kelas-page .modal-actions { margin-top:28px; padding-top:21px; border-top:1px solid #f1ebe7; }
+.manajemen-kelas-page .modal-actions .subtle-button { padding:12px 19px; border-radius:11px; background:#f6f3ef; color:#998a80; }
+.manajemen-kelas-page .modal-actions .subtle-button:hover { background:#eee9e3; }
+.manajemen-kelas-page .roster-list { gap:10px; padding:2px; }
+.manajemen-kelas-page .roster-row { padding:13px; border:1px solid #f0ece6; border-radius:14px; background:#fffefc; transition:all .25s ease; }
+.manajemen-kelas-page .roster-row:hover { border-color:#ddebdd; background:#f8fbf6; transform:translateX(4px); }
+.manajemen-kelas-page .small-avatar { width:42px; height:42px; border-radius:14px; background:#e5f0e4; color:#78977d; font-size:14px; }
+.manajemen-kelas-page .roster-row b { color:#88796f; font-size:12px; }
+.manajemen-kelas-page .roster-row small { color:#b0a49b; font-size:10px; }
+.manajemen-kelas-page .account-active { color:#82a58a!important; }
+.manajemen-kelas-page .account-inactive { color:#c18f80!important; }
+.manajemen-kelas-page .admin-table td.admin-empty { padding:40px 15px!important; border:0; border-radius:0; background:transparent; color:#b8aaa1!important; font-style:normal; text-align:center; }
+@keyframes classRowEnter { from{opacity:0;transform:translateY(9px)} to{opacity:1;transform:translateY(0)} }
+@keyframes classModalPop { from{opacity:0;transform:translateY(20px) scale(.96)} to{opacity:1;transform:translateY(0) scale(1)} }
+@keyframes cmCardEnter { from{opacity:0;transform:translateY(12px)} to{opacity:1;transform:translateY(0)} }
+@media (max-width:900px) {
+  .manajemen-kelas-page .panel.admin-report-list { padding:22px; }
+  .manajemen-kelas-page .class-list-heading { align-items:flex-start; }
+}
+@media (max-width:680px) {
+  .manajemen-kelas-page .panel.admin-report-list { padding:16px; border-radius:18px; }
+  .manajemen-kelas-page .class-list-heading h2 { font-size:21px; }
+  .manajemen-kelas-page .class-list-tools { flex-wrap:wrap; }
+  .manajemen-kelas-page .class-count { padding:8px 10px; }
+  .manajemen-kelas-page .admin-table { min-width:620px; }
+  .manajemen-kelas-page .modal-card { padding:21px; border-radius:20px; }
+  .manajemen-kelas-page .form-grid { grid-template-columns:1fr; }
+  .manajemen-kelas-page .modal-actions { gap:8px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .manajemen-kelas-page *, .manajemen-kelas-page *::before, .manajemen-kelas-page *::after { animation:none!important; transition:none!important; }
+}
+
+/* Card-list layout matched to the supplied SahabatCare reference. */
+.manajemen-kelas-page {
+  width:100%;
+  max-width:none;
+  margin:0;
+  box-sizing:border-box;
+  padding:22px 0 40px;
+  font-family:'Inter','Segoe UI',sans-serif;
+  color:#9f918a;
+}
+.manajemen-kelas-page .panel.admin-report-list.class-management-card {
+  width:100%;
+  max-width:none;
+  margin:0 auto;
+  padding:12px;
+  overflow:hidden;
+  border:1px solid #eee9e5;
+  border-radius:22px;
+  background:#fff;
+  box-shadow:0 10px 30px rgba(154,137,122,.07);
+}
+.manajemen-kelas-page .class-hero {
+  position:relative;
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 48px;
+  gap:14px 12px;
+  padding:24px 30px;
+  border:0;
+  border-radius:24px;
+  background:
+    radial-gradient(circle at 90% 15%, #fbe5ce 0, transparent 25%),
+    radial-gradient(circle at 70% 100%, #dcecf7 0, transparent 32%),
+    linear-gradient(115deg, #e8f2e6, #fff5e8);
+}
+.manajemen-kelas-page .class-hero-kicker { color:#91b49a; font-size:10px; font-weight:700; letter-spacing:.08em; }
+.manajemen-kelas-page .class-hero-copy h1 { margin:6px 0 3px; color:#88796f; font-size:24px; font-weight:600; letter-spacing:-.4px; }
+.manajemen-kelas-page .class-hero-copy p { margin:0; color:#a99c93; font-size:11px; }
+.manajemen-kelas-page .class-hero-icon { display:grid; width:48px; height:48px; place-items:center; border-radius:15px; background:#e5f0e4; color:#829f86; }
+.manajemen-kelas-page .class-hero-icon svg { width:25px; height:25px; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
+.manajemen-kelas-page .class-summary-grid { display:grid; grid-column:1/-1; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; }
+.manajemen-kelas-page .class-summary-card { display:flex; min-height:72px; flex-direction:column; justify-content:space-between; gap:5px; padding:10px; border-radius:12px; }
+.manajemen-kelas-page .class-summary-card small { font-size:10px; }
+.manajemen-kelas-page .class-summary-card b { font-size:23px; font-weight:600; line-height:1; }
+.manajemen-kelas-page .summary-total { background:#f0dce7; color:#b27e98; }
+.manajemen-kelas-page .summary-smp { background:#e9e0f4; color:#7a65b5; }
+.manajemen-kelas-page .summary-smk { background:#dcecf7; color:#7198b4; }
+.manajemen-kelas-page .class-list-section { padding:24px 4px 5px; }
+.manajemen-kelas-page .class-list-topline { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:26px; }
+.manajemen-kelas-page .class-list-topline h2 { margin:0; color:#34483c; font-size:16px; font-weight:650; }
+.manajemen-kelas-page .class-total-pill { padding:4px 9px; border-radius:999px; background:#e5f6ea; color:#168451; font-size:10px; font-weight:700; white-space:nowrap; }
+.manajemen-kelas-page .class-list-controls { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:20px; }
+.manajemen-kelas-page .class-list-controls .class-filters { display:flex; width:auto; gap:5px; margin:0; padding:0; border-radius:0; background:transparent; }
+.manajemen-kelas-page .class-list-controls .class-filter { min-width:0; padding:6px 11px; border:0; border-radius:999px; background:#f2f2f0; color:#837d76; font-size:10px; font-weight:600; }
+.manajemen-kelas-page .class-list-controls .class-filter.active { background:#d9f2e2; color:#168451; box-shadow:none; }
+.manajemen-kelas-page .class-list-controls .class-filter:hover { background:#eaf5eb; color:#5c8c68; }
+.manajemen-kelas-page .class-list-controls .class-add-button { min-height:39px; padding:9px 13px; border:0; border-radius:11px; background:#91b49a; color:#fff; box-shadow:none; font-size:10px; }
+.manajemen-kelas-page .class-list-controls .class-add-button:hover { transform:translateY(-2px); background:#7fa78a; box-shadow:0 6px 14px rgba(145,180,154,.2); }
+.manajemen-kelas-page .class-list-controls .class-add-button::after { display:none; }
+.manajemen-kelas-page .class-list-controls .class-add-button span { margin:0 2px 0 0; font-size:13px; }
+.manajemen-kelas-page .class-card-list { display:grid; gap:9px; }
+.manajemen-kelas-page .class-entry { display:grid; grid-template-columns:38px minmax(0,1fr) auto auto; align-items:center; gap:14px; min-height:63px; padding:9px 14px; border:1px solid #e9e7e3; border-radius:14px; background:#fff; transition:background .2s ease,border-color .2s ease,transform .2s ease,box-shadow .2s ease; }
+.manajemen-kelas-page .class-entry:hover { transform:translateY(-1px); border-color:#dce8dc; background:#fdfefb; box-shadow:0 5px 14px rgba(154,137,122,.06); }
+.manajemen-kelas-page .class-entry-icon { display:grid; width:38px; height:38px; place-items:center; border-radius:10px; background:#e5f0e4; color:#78977d; }
+.manajemen-kelas-page .class-entry-icon.level-smk { background:#e2edf5; color:#819fb4; }
+.manajemen-kelas-page .class-entry-icon svg { width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:1.65; stroke-linecap:round; stroke-linejoin:round; }
+.manajemen-kelas-page .class-entry-copy { display:flex; min-width:0; flex-direction:column; gap:2px; }
+.manajemen-kelas-page .class-entry-copy b { overflow:hidden; color:#2e3934; font-size:13px; font-weight:700; text-overflow:ellipsis; white-space:nowrap; }
+.manajemen-kelas-page .class-entry-copy small { overflow:hidden; color:#aa9a90; font-size:10px; text-overflow:ellipsis; white-space:nowrap; }
+.manajemen-kelas-page .class-entry-status { padding:4px 9px; border-radius:999px; font-size:9px; font-weight:700; white-space:nowrap; }
+.manajemen-kelas-page .class-entry-status.is-active { background:#d9f3e3; color:#168451; }
+.manajemen-kelas-page .class-entry-status.is-inactive { background:#fbe2df; color:#d64d46; }
+.manajemen-kelas-page .class-entry-actions { display:flex; align-items:center; gap:8px; margin-left:4px; }
+.manajemen-kelas-page .class-entry-actions .icon-action { display:grid; width:32px; height:32px; place-items:center; padding:0; border:0; border-radius:8px; background:transparent; color:#91b9a6; }
+.manajemen-kelas-page .class-entry-actions .icon-action svg { width:14px; height:14px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+.manajemen-kelas-page .class-entry-actions .icon-action:hover { transform:translateY(-1px); background:#edf6ee; color:#688d70; }
+.manajemen-kelas-page .class-entry-actions .edit-action { color:#c5a65e; }
+.manajemen-kelas-page .class-entry-actions .edit-action:hover { background:#fff6df; color:#a98737; }
+.manajemen-kelas-page .class-entry-actions .delete-action { color:#d49a86; }
+.manajemen-kelas-page .class-entry-actions .delete-action:hover { background:#fff0ea; color:#bb735c; }
+.manajemen-kelas-page .class-list-empty { padding:30px 15px; border:1px dashed #e8e5df; border-radius:13px; color:#aa9d94; font-size:12px; text-align:center; }
+@media (max-width:700px) {
+  .manajemen-kelas-page { width:100%; margin:0; padding:16px 12px 28px; }
+  .manajemen-kelas-page .panel.admin-report-list.class-management-card { padding:9px; border-radius:18px; }
+  .manajemen-kelas-page .class-hero { padding:13px; }
+  .manajemen-kelas-page .class-hero-copy h1 { font-size:21px; }
+  .manajemen-kelas-page .class-summary-card { min-height:65px; padding:8px; }
+  .manajemen-kelas-page .class-summary-card small { font-size:9px; }
+  .manajemen-kelas-page .class-summary-card b { font-size:20px; }
+  .manajemen-kelas-page .class-entry { grid-template-columns:34px minmax(0,1fr) auto; gap:10px; padding:8px 10px; }
+  .manajemen-kelas-page .class-entry-icon { width:34px; height:34px; }
+  .manajemen-kelas-page .class-entry-actions { grid-column:2/-1; justify-content:flex-end; }
+}
+@media (max-width:420px) {
+  .manajemen-kelas-page .class-summary-grid { grid-template-columns:1fr; }
+  .manajemen-kelas-page .class-summary-card { min-height:55px; }
+  .manajemen-kelas-page .class-list-controls { align-items:flex-start; flex-direction:column; }
+  .manajemen-kelas-page .class-list-controls .class-add-button { align-self:flex-end; }
+}
+.manajemen-kelas-page .panel.admin-report-list.class-management-card {
+  overflow:visible;
+  padding:0;
+  border:0;
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+}
+
+/* Modal tambah/edit kelas — samakan persis dengan Kelola Pengguna. */
+.manajemen-kelas-page .modal-backdrop,
+.kp-modal-backdrop {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 10000 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  padding: 20px !important;
+  background: rgba(145, 137, 128, .28) !important;
+  backdrop-filter: blur(9px) !important;
+  -webkit-backdrop-filter: blur(9px) !important;
+  overflow-y: auto !important;
+  box-sizing: border-box !important;
+  animation: modalFade .3s ease both;
+}
+
+.manajemen-kelas-page .modal-card,
+.kp-modal-backdrop .user-modal {
+  box-sizing: border-box !important;
+  position: relative !important;
+  display: flex !important;
+  flex-direction: column !important;
+  width: 100% !important;
+  max-width: 480px !important;
+  max-height: 94vh !important;
+  overflow-y: auto !important;
+  padding: 26px !important;
+  border: 1px solid #f5f0ec !important;
+  border-radius: 32px !important;
+  background: #fff !important;
+  box-shadow: 0 20px 65px rgba(150, 133, 119, .14) !important;
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif !important;
+  animation: modalSlide .35s cubic-bezier(.16, 1, .3, 1) both !important;
+}
+
+.manajemen-kelas-page .modal-head,
+.kp-modal-backdrop .user-modal .modal-head {
+  display: flex !important;
+  align-items: flex-start !important;
+  justify-content: space-between !important;
+  gap: 20px !important;
+  padding-bottom: 25px !important;
+  margin: 0 0 22px !important;
+  border-bottom: 1px solid #f1ebe7 !important;
+  animation: modalRise .35s ease both !important;
+}
+
+.manajemen-kelas-page .modal-head .eyebrow,
+.kp-modal-backdrop .user-modal .modal-head .eyebrow {
+  display: inline-flex !important;
+  align-items: center !important;
+  margin: 0 0 15px !important;
+  padding: 10px 13px !important;
+  border-radius: 10px !important;
+  background: #eaf3e8 !important;
+  color: #85a58a !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  letter-spacing: 1.7px !important;
+  text-transform: uppercase !important;
+}
+.manajemen-kelas-page .modal-head .eyebrow::before,
+.kp-modal-backdrop .user-modal .modal-head .eyebrow::before {
+  display: none !important;
+}
+
+.manajemen-kelas-page .modal-head h2,
+.kp-modal-backdrop .user-modal .modal-head h2 {
+  margin: 0 0 12px !important;
+  color: #927f75 !important;
+  font-size: 29px !important;
+  font-weight: 700 !important;
+  letter-spacing: -.7px !important;
+  line-height: 1.2 !important;
+}
+
+.manajemen-kelas-page .modal-head p,
+.kp-modal-backdrop .user-modal .modal-head p {
+  margin: 0 !important;
+  color: #b39d91 !important;
+  font-size: 15px !important;
+  line-height: 1.6 !important;
+}
+
+.manajemen-kelas-page .close-button,
+.kp-modal-backdrop .user-modal .close-button {
+  display: grid !important;
+  width: 46px !important;
+  height: 46px !important;
+  flex-shrink: 0 !important;
+  place-items: center !important;
+  padding: 0 !important;
+  border: 1px solid #eee8e3 !important;
+  border-radius: 16px !important;
+  background: #fff !important;
+  color: #b39d91 !important;
+  font-size: 25px !important;
+  line-height: 1 !important;
+  cursor: pointer !important;
+  transition: all .25s ease !important;
+}
+.manajemen-kelas-page .close-button:hover,
+.kp-modal-backdrop .user-modal .close-button:hover {
+  background: #f9eee9 !important;
+  color: #cd998a !important;
+  transform: rotate(90deg) !important;
+}
+
+.manajemen-kelas-page .modal-card form,
+.kp-modal-backdrop .user-modal form {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 0 !important;
+  padding: 0 !important;
+}
+
+.manajemen-kelas-page .form-grid,
+.kp-modal-backdrop .user-modal .form-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 16px 16px !important;
+  padding-bottom: 22px !important;
+  margin: 0 !important;
+  border-bottom: 1px solid #f1ebe7 !important;
+  animation: modalRise .4s .08s ease both !important;
+}
+
+.manajemen-kelas-page .form-grid .field:last-child:nth-child(odd),
+.kp-modal-backdrop .user-modal .form-grid .field:last-child:nth-child(odd) {
+  grid-column: 1 / -1 !important;
+}
+
+.manajemen-kelas-page .modal-card form .field,
+.kp-modal-backdrop .user-modal form .field {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 20px !important;
+  margin: 0 !important;
+  color: #77758d !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+}
+
+.manajemen-kelas-page .modal-card form .field > span,
+.kp-modal-backdrop .user-modal form .field > span {
+  color: #77758d !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+}
+
+.manajemen-kelas-page .form-grid label,
+.kp-modal-backdrop .user-modal .form-grid label {
+  display: block !important;
+  margin: 0 0 10px !important;
+  color: #77758d !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+}
+
+.manajemen-kelas-page .form-grid input,
+.manajemen-kelas-page .form-grid select,
+.manajemen-kelas-page .modal-card input,
+.manajemen-kelas-page .modal-card select,
+.kp-modal-backdrop .user-modal .form-grid input,
+.kp-modal-backdrop .user-modal .form-grid select {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  height: 52px !important;
+  padding: 0 14px !important;
+  border: 1px solid #d9d9f4 !important;
+  border-radius: 14px !important;
+  outline: none !important;
+  background: #fcfbfd !important;
+  color: #6f6b78 !important;
+  font-family: inherit !important;
+  font-size: 16px !important;
+  transition: all .25s ease !important;
+}
+
+.manajemen-kelas-page .form-grid input::placeholder,
+.manajemen-kelas-page .modal-card input::placeholder,
+.kp-modal-backdrop .user-modal .form-grid input::placeholder {
+  color: #999bb7 !important;
+}
+
+.manajemen-kelas-page .form-grid input:hover,
+.manajemen-kelas-page .form-grid select:hover,
+.manajemen-kelas-page .modal-card input:hover,
+.manajemen-kelas-page .modal-card select:hover,
+.kp-modal-backdrop .user-modal .form-grid input:hover,
+.kp-modal-backdrop .user-modal .form-grid select:hover {
+  border-color: #c5c5e8 !important;
+  background: #fff !important;
+}
+
+.manajemen-kelas-page .form-grid input:focus,
+.manajemen-kelas-page .form-grid select:focus,
+.manajemen-kelas-page .modal-card input:focus,
+.manajemen-kelas-page .modal-card select:focus,
+.kp-modal-backdrop .user-modal .form-grid input:focus,
+.kp-modal-backdrop .user-modal .form-grid select:focus {
+  border-color: #a8cbae !important;
+  background: #fff !important;
+  box-shadow: 0 0 0 4px rgba(145, 180, 154, .12) !important;
+}
+
+.manajemen-kelas-page .modal-actions,
+.kp-modal-backdrop .user-modal .modal-actions {
+  display: flex !important;
+  justify-content: flex-end !important;
+  align-items: center !important;
+  gap: 10px !important;
+  padding-top: 16px !important;
+  margin: 0 !important;
+  animation: modalRise .4s .16s ease both !important;
+}
+
+.manajemen-kelas-page .modal-actions .subtle-button,
+.kp-modal-backdrop .user-modal .modal-actions .subtle-button {
+  min-height: 48px !important;
+  padding: 0 18px !important;
+  border: 1px solid #eee5dc !important;
+  border-radius: 15px !important;
+  background: #f8f4ef !important;
+  color: #a38e7d !important;
+  font-family: inherit !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+  transition: all .25s ease !important;
+}
+.manajemen-kelas-page .modal-actions .subtle-button:hover,
+.kp-modal-backdrop .user-modal .modal-actions .subtle-button:hover {
+  background: #f0eae2 !important;
+  transform: translateY(-2px) !important;
+}
+
+.manajemen-kelas-page .modal-actions .primary-button,
+.kp-modal-backdrop .user-modal .modal-actions .primary-button {
+  min-height: 48px !important;
+  padding: 0 19px !important;
+  border: 1px solid #c9dfcb !important;
+  border-radius: 15px !important;
+  background: linear-gradient(135deg, #c5dfc8, #a8cbae) !important;
+  color: #648b6b !important;
+  font-family: inherit !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  box-shadow: 0 7px 17px rgba(145, 180, 154, .18) !important;
+  cursor: pointer !important;
+  transition: all .25s ease !important;
+}
+.manajemen-kelas-page .modal-actions .primary-button:hover,
+.kp-modal-backdrop .user-modal .modal-actions .primary-button:hover {
+  background: linear-gradient(135deg, #b5d7ba, #98c3a0) !important;
+  color: #527b59 !important;
+  transform: translateY(-3px) !important;
+  box-shadow: 0 10px 20px rgba(145, 180, 154, .25) !important;
+}
+.manajemen-kelas-page .modal-actions button:active,
+.kp-modal-backdrop .user-modal .modal-actions button:active {
+  transform: scale(.97) !important;
+}
+@keyframes modalFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes modalSlide {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+@keyframes modalRise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media (max-width: 600px) {
+  .manajemen-kelas-page .modal-backdrop { padding: 14px; }
+  .manajemen-kelas-page .modal-card { padding: 24px 20px; border-radius: 22px; }
+  .manajemen-kelas-page .modal-head { gap: 12px; margin-bottom: 20px; padding-bottom: 18px; }
+  .manajemen-kelas-page .modal-head h2 { font-size: 22px; }
+  .manajemen-kelas-page .form-grid { grid-template-columns: 1fr; gap: 14px; padding-bottom: 20px; }
+  .manajemen-kelas-page .form-grid .field:last-child:nth-child(odd) { grid-column: auto; }
+  .manajemen-kelas-page .form-grid input,
+  .manajemen-kelas-page .form-grid select { height: 46px; font-size: 14px; }
+  .manajemen-kelas-page .modal-actions { flex-direction: row; align-items: center; gap: 10px; }
+  .manajemen-kelas-page .modal-actions button { min-height: 44px; padding: 0 16px; font-size: 13.5px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .manajemen-kelas-page .modal-backdrop,.manajemen-kelas-page .modal-card { animation:none!important; }
+}

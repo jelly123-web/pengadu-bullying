@@ -1,0 +1,126 @@
+/* =========================================
+   SIDEBAR - RUANG AMAN
+   Tema pastel sage, cream, dan soft neutral
+========================================= */
+
+.app-shell {
+  --side-bg: #ffffff;
+  --side-text: #827a73;
+  --side-muted: #b3a79e;
+  --side-border: #f0ebe6;
+  --side-sage: #eaf3e9;
+  --side-sage-dark: #78977d;
+  --side-icon-bg: #f7f5f1;
+  --side-shadow: 8px 0 30px rgba(160, 145, 130, 0.045);
+}
+
+.app-shell .sidebar {
+  width: 236px;
+  min-width: 236px;
+  flex: 0 0 236px;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  align-self: flex-start;
+  display: flex;
+  flex-direction: column;
+  padding: 27px 17px 20px;
+  background: var(--side-bg);
+  border-right: 1px solid var(--side-border);
+  box-shadow: var(--side-shadow);
+  z-index: 20;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: #e6e2dc transparent;
+}
+
+/* Keep the sidebar footprint consistent across all account roles. */
+.app-shell:is(.role-siswa, .role-guru-bk, .role-superadmin) .sidebar {
+  width: 236px;
+  min-width: 236px;
+  flex: 0 0 236px;
+}
+
+.app-shell .sidebar .brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 3px 9px 29px;
+  color: #82766e;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.app-shell .sidebar .brand-mark {
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  background: linear-gradient(145deg, #e5f1e3, #d4e8d5);
+  color: #739579;
+  font-size: 23px;
+  font-weight: 800;
+  box-shadow: 0 5px 13px rgba(139, 174, 143, 0.13);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.app-shell .sidebar .brand:hover .brand-mark {
+  transform: rotate(-7deg) scale(1.05);
+  box-shadow: 0 7px 17px rgba(139, 174, 143, 0.2);
+}
+
+.app-shell .sidebar .brand > span:last-child { display: flex; flex-direction: column; gap: 3px; }
+.app-shell .sidebar .brand b { color: #8d7d73; font-size: 19px; font-weight: 800; letter-spacing: -.8px; }
+.app-shell .sidebar .brand small { white-space: nowrap; color: #b5a69b; font-size: 9px; font-weight: 700; letter-spacing: 2px; }
+.app-shell .sidebar .nav-caption { margin: 0 0 12px; padding: 0 12px; color: #b6aaa0; font-size: 10px; font-weight: 800; letter-spacing: 1.6px; }
+
+.app-shell .sidebar .main-nav { display: flex; flex-direction: column; gap: 5px; flex: 1; max-height: none; overflow-y: auto; overflow-x: hidden; padding: 0 2px 15px; }
+.app-shell .sidebar .main-nav::-webkit-scrollbar { width: 4px; }
+.app-shell .sidebar .main-nav::-webkit-scrollbar-thumb { background: #e9e2dc; border-radius: 10px; }
+.app-shell .sidebar .sidebar-menu { position: relative; width: 100%; min-height: 46px; display: flex; align-items: center; gap: 10px; padding: 4px 9px; border: 1px solid transparent; border-radius: 14px; background: transparent; color: #849187; font-family: inherit; font-size: 13px; font-weight: 550; text-align: left; cursor: pointer; transition: all .28s ease; }
+.app-shell .sidebar .sidebar-menu > span:last-of-type { min-width: 0; white-space: nowrap; }
+.app-shell .sidebar .sidebar-icon { width: 34px; height: 34px; min-width: 34px; display: flex; align-items: center; justify-content: center; border-radius: 11px; color: #829987; background: #f1f6f0; transition: all .28s ease; }
+.app-shell .sidebar .sidebar-icon svg { display: block; width: 18px; height: 18px; }
+.app-shell .sidebar .sidebar-menu:hover { background: #f2f8f1; color: #63886e; transform: translateX(3px); }
+.app-shell .sidebar .sidebar-menu:hover .sidebar-icon { background: #e7f1e5; color: #63886e; transform: scale(1.06); }
+.app-shell .sidebar .sidebar-menu.active { background: #eaf3e9; border-color: #dceadb; color: #638b70; font-weight: 650; box-shadow: 0 5px 15px rgba(113, 155, 121, .08); }
+.app-shell .sidebar .sidebar-menu.active::before { content: ""; position: absolute; left: -4px; top: 50%; transform: translateY(-50%); width: 4px; height: 25px; border-radius: 10px; background: #91b49a; }
+.app-shell .sidebar .sidebar-menu.active .sidebar-icon { background: #dcebdc; color: #64896b; }
+.app-shell .sidebar .nav-count { min-width: 22px; height: 22px; margin-left: auto; padding: 0 6px; display: grid; place-items: center; border-radius: 8px; background: #f9e3d9; color: #bf8877; font-size: 10px; font-weight: 800; }
+.app-shell .sidebar .sidebar-bottom { flex-shrink: 0; margin-top: auto; padding-top: 15px; border-top: 1px solid var(--side-border); }
+.app-shell .sidebar .sidebar-bottom button,.app-shell .sidebar .sidebar-bottom .logout { width: 100%; min-height: 43px; display: flex; align-items: center; gap: 11px; padding: 9px 12px; border: 1px solid transparent; border-radius: 12px; background: #fff8f5; color: #bd897a; font-family: inherit; font-size: 13px; font-weight: 650; cursor: pointer; transition: all .22s ease; }
+.app-shell .sidebar .sidebar-bottom button:hover,.app-shell .sidebar .sidebar-bottom .logout:hover { background: #f9e9e2; border-color: #f3ddd3; transform: translateY(-2px); }
+.app-shell .sidebar .sidebar-bottom .sidebar-logout { justify-content:flex-start; text-decoration:none; }
+.app-shell .sidebar .sidebar-bottom .sidebar-logout svg { width:16px; height:16px; flex:0 0 16px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+.app-shell .sidebar::-webkit-scrollbar { width: 4px; }
+.app-shell .sidebar::-webkit-scrollbar-thumb { background: #e8e3dc; border-radius: 10px; }
+
+@keyframes sidebarAppear { from { opacity: 0; transform: translateX(-12px); } to { opacity: 1; transform: translateX(0); } }
+.app-shell .sidebar { animation: sidebarAppear .45s ease both; }
+
+@media (max-width: 1000px) {
+  .app-shell .sidebar { width: 216px; min-width: 216px; flex: 0 0 216px; padding-left: 10px; padding-right: 10px; }
+  .app-shell:is(.role-siswa, .role-guru-bk, .role-superadmin) .sidebar { width: 216px; min-width: 216px; flex-basis: 216px; }
+  .app-shell .sidebar .sidebar-menu { font-size: 12px; gap: 8px; }
+}
+
+@media (max-width: 700px) {
+  .app-shell { display: grid; grid-template-columns: 76px minmax(0, 1fr); align-items: start; }
+  .app-shell .sidebar { width: 76px; min-width: 76px; min-height: 100vh; height: 100vh; padding: 20px 10px; align-items: center; }
+  .app-shell:is(.role-siswa, .role-guru-bk, .role-superadmin) .sidebar { width: 76px; min-width: 76px; flex-basis: 76px; }
+  .app-shell .sidebar .brand { padding: 3px 0 25px; justify-content: center; }
+  .app-shell .sidebar .brand > span:last-child,.app-shell .sidebar .nav-caption { display: none; }
+  .app-shell .sidebar .main-nav { width: 100%; align-items: center; }
+  .app-shell .sidebar .sidebar-menu { width: 48px; min-height: 48px; justify-content: center; padding: 7px; font-size: 0; }
+  .app-shell .sidebar .sidebar-icon { width: 38px; height: 38px; }
+  .app-shell .sidebar .nav-count { position: absolute; top: 0; right: 0; min-width: 16px; height: 16px; padding: 0 3px; font-size: 9px; }
+  .app-shell .sidebar .sidebar-bottom { width: 100%; }
+  .app-shell .sidebar .sidebar-bottom button,.app-shell .sidebar .sidebar-bottom .logout { justify-content: center; padding: 8px; font-size: 0; }
+  .app-shell .main-area { min-width: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app-shell .sidebar,.app-shell .sidebar * { animation: none !important; transition: none !important; }
+}

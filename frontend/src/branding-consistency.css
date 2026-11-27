@@ -1,0 +1,19 @@
+.login-brand .brand-mark { overflow:hidden; }
+.login-brand .brand-mark img { width:100%; height:100%; object-fit:contain; }
+.login-brand > span:last-child { min-width:0; }
+.login-brand > span:last-child b { display:block; overflow-wrap:anywhere; }
+@media(max-width:700px) {
+  .sidebar .sidebar-bottom { display:flex; justify-content:flex-end; margin-top:7px; }
+  .sidebar .sidebar-bottom .sidebar-logout { width:auto; min-height:34px; padding:0 12px; }
+}
+
+/* Keep native dropdown controls rounded and consistent across every role and page. */
+select {
+  border-radius: 12px !important;
+  transition: border-color .2s ease, box-shadow .2s ease, background-color .2s ease;
+  cursor: pointer;
+}
+select:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(145, 180, 154, .16);
+}

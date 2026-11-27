@@ -1,0 +1,7 @@
+.student-notification-center { animation:studentNoticeEnter .45s ease both; }
+.student-notification-center .notification-list { min-height:230px; }
+.student-notification-center .notification-item { padding:19px 20px; }
+.student-notification-center .notification-item > div { flex:1; }
+.student-notification-center .notification-item b { color:#536276; font-size:13px; }
+.student-notification-center .notification-item small { color:#96a1ae; }
+@media(prefers-reduced-motion:reduce) { .student-notification-center { animation:none!important; } }

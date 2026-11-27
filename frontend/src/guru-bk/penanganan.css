@@ -1,0 +1,65 @@
+.guru-bk-handling-total {
+  margin-left: auto;
+  flex-shrink: 0;
+  padding: 9px 13px;
+  border-radius: 999px;
+  background: rgba(255,255,255,.72);
+  color: #6f9a7d;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.guru-bk-handling .guru-bk-welcome .welcome-copy { flex: 1; }
+
+.guru-bk-handling-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.guru-bk-handling-summary article {
+  display: flex;
+  min-height: 120px;
+  flex-direction: column;
+  gap: 7px;
+  padding: 19px 21px;
+  border: 1px solid #fff;
+  border-radius: 19px;
+  background: linear-gradient(140deg, #e5e8ff, #f0efff);
+  box-shadow: 0 6px 18px rgba(120, 135, 155, .055);
+}
+
+.guru-bk-handling-summary article:nth-child(2) { background: linear-gradient(140deg, #d9f1e9, #edf8f3); }
+.guru-bk-handling-summary article:nth-child(3) { background: linear-gradient(140deg, #fff0d5, #fff6e8); }
+.guru-bk-handling-summary span { color: #758494; font-size: 11px; font-weight: 700; }
+.guru-bk-handling-summary b { color: #536276; font-size: 27px; line-height: 1; }
+.guru-bk-handling-summary small { color: #98a3ae; font-size: 10px; }
+
+.guru-bk-handling-panel { min-width: 0; }
+.guru-bk-handling-table-wrap { overflow-x: auto; }
+.guru-bk-handling-table { width: 100%; min-width: 950px; border-collapse: separate; border-spacing: 0; text-align: left; }
+.guru-bk-handling-table th { padding: 12px 13px; background: #f7f8fa; color: #82909b; font-size: 9px; font-weight: 800; letter-spacing: .65px; white-space: nowrap; }
+.guru-bk-handling-table td { padding: 13px; border-top: 1px solid #f0f1f3; color: #667482; font-size: 11px; white-space: nowrap; }
+.guru-bk-handling-table tbody tr:hover td { background: #fcfbff; }
+.guru-bk-handling-id { padding: 0; border: 0; background: transparent; color: #789a83; font: inherit; font-weight: 800; }
+.guru-bk-handling-id:hover { text-decoration: underline; }
+.guru-bk-handling-actions { display: flex; align-items: center; gap: 7px; min-width: 390px; }
+.guru-bk-handling-actions button,
+.guru-bk-handling-actions select { min-height: 34px; padding: 0 31px 0 11px; border: 1px solid #e1eae2; border-radius: 10px; background-color: #f8fbf8; color: #63866d; font-size: 11px; font-weight: 700; white-space: nowrap; }
+.guru-bk-handling-actions button { min-height: 34px; padding: 0 11px; border: 1px solid #e7eee8; border-radius: 10px; background: #fff; color: #6f9278; font-size: 11px; font-weight: 700; white-space: nowrap; transition: transform .16s ease, box-shadow .16s ease, background .16s ease; }
+.guru-bk-handling-actions button:hover { transform: translateY(-1px); box-shadow: 0 4px 10px rgba(99,132,105,.1); }
+.guru-bk-handling-actions select { min-width: 132px; appearance: none; -webkit-appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%237b9a80' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 10px center; cursor: pointer; transition: border-color .18s ease, box-shadow .18s ease, background-color .18s ease; }
+.guru-bk-handling-actions select:hover, .guru-bk-handling-actions select:focus { outline: 0; border-color: #a8c9ad; background-color: #fff; box-shadow: 0 0 0 3px rgba(145,180,154,.13); }
+.guru-bk-handling-actions .guru-bk-action-verify { border-color: #dae8ff; background: #eef3ff; color: #7182bd; }
+.guru-bk-handling-actions .guru-bk-action-complete { border-color: #d8ecdf; background: #e9f5ed; color: #648e70; }
+.guru-bk-handling-actions .guru-bk-action-detail { border-color: #e5e4f6; background: #faf9ff; color: #7b78ad; }
+.guru-bk-handling-table th:last-child, .guru-bk-handling-table td:last-child { min-width: 410px; }
+.guru-bk-handling-empty { height: 140px; text-align: center; }
+.guru-bk-handling-empty b, .guru-bk-handling-empty span { display: block; }
+.guru-bk-handling-empty b { margin-bottom: 5px; color: #536276; }
+.guru-bk-handling-empty span { color: #98a3ae; font-size: 10px; }
+
+@media (max-width: 700px) {
+  .guru-bk-handling-summary { grid-template-columns: 1fr; gap: 10px; }
+  .guru-bk-handling-summary article { min-height: 100px; }
+}

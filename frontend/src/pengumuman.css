@@ -1,0 +1,78 @@
+.announcement-admin-page { display:grid; gap:20px; color:#536157; }
+.announcement-hero { display:flex; align-items:center; justify-content:space-between; gap:22px; min-height:150px; padding:26px 30px; border:1px solid #edf1e9; border-radius:22px; background:linear-gradient(115deg,#f2f8ef,#fbfaf6); }
+.announcement-eyebrow { color:#86a18b; font-size:10px; font-weight:800; letter-spacing:1.7px; }
+.announcement-hero h1 { margin:9px 0 8px; color:#89796f; font-size:28px; font-weight:800; letter-spacing:-.8px; }
+.announcement-hero p { margin:0; color:#a99b91; font-size:12px; line-height:1.7; }
+.announcement-create-button { min-height:44px; padding:0 18px; border:1px solid #85a990; border-radius:12px; background:linear-gradient(135deg,#9bbca2,#85a990); color:#fff; font-size:11px; font-weight:750; cursor:pointer; box-shadow:0 5px 12px rgba(117,158,127,.18); transition:transform .2s ease,box-shadow .2s ease; }
+.announcement-create-button:hover { transform:translateY(-2px); box-shadow:0 8px 17px rgba(117,158,127,.24); }
+.announcement-list-heading { display:flex; align-items:center; justify-content:space-between; }
+.announcement-list-heading h2 { margin:0 0 5px; color:#45584a; font-size:17px; }
+.announcement-list-heading p { margin:0; color:#929f95; font-size:11px; }
+.announcement-admin-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.announcement-admin-card { min-width:0; display:flex; flex-direction:column; align-items:flex-start; padding:21px; border:1px solid #edf0e9; border-radius:18px; background:linear-gradient(145deg,#fff,#fcfdfb); box-shadow:0 6px 22px rgba(73,100,78,.045); transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease; }
+.announcement-admin-card:hover { transform:translateY(-3px); border-color:#dce9d9; box-shadow:0 11px 25px rgba(73,100,78,.09); }
+.announcement-admin-card-head { width:100%; display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:14px; }
+.announcement-publish-status { display:inline-flex; align-items:center; gap:7px; padding:7px 10px; border-radius:30px; font-size:10px; font-weight:750; }
+.announcement-publish-status i { width:7px; height:7px; border-radius:50%; background:currentColor; }
+.announcement-publish-status.published { background:#eaf4e9; color:#72977a; }
+.announcement-publish-status.draft { background:#fff3df; color:#b1945d; }
+.announcement-audience { color:#8d9b90; font-size:10px; text-align:right; }
+.announcement-admin-card h3 { margin:0 0 5px; color:#405448; font-size:17px; line-height:1.45; }
+.announcement-admin-card time { color:#9eaaa0; font-size:10px; }
+.announcement-admin-card > p { flex:1; width:100%; margin:15px 0 19px; color:#748278; font-size:12px; line-height:1.8; white-space:pre-wrap; }
+.announcement-admin-actions { width:100%; display:flex; flex-wrap:wrap; gap:8px; padding-top:14px; border-top:1px solid #edf1eb; }
+.announcement-admin-actions button { min-height:34px; padding:0 12px; border:1px solid transparent; border-radius:9px; font-size:10px; font-weight:750; cursor:pointer; transition:transform .2s ease,background .2s ease,border-color .2s ease; }
+.announcement-admin-actions button:hover { transform:translateY(-2px); }
+.announcement-edit { border-color:#e2ede0!important; background:#f3f8f1; color:#78977e; }
+.announcement-publish { border-color:#dcebdd!important; background:#eaf3e9; color:#668d70; }
+.announcement-unpublish { border-color:#f1e8d5!important; background:#fff8eb; color:#b49a62; }
+.announcement-delete { border-color:#f2e3df!important; background:#fbf1ee; color:#c28e80; }
+.announcement-empty { grid-column:1/-1; padding:42px 20px; border:1px dashed #dce7d9; border-radius:18px; background:#fbfdf9; text-align:center; }
+.announcement-empty b { color:#45584a; font-size:14px; }
+.announcement-empty p { margin:8px 0 0; color:#929f95; font-size:11px; }
+.announcement-modal-backdrop { position:fixed; inset:0; z-index:2147483000; box-sizing:border-box; display:flex; align-items:center; justify-content:center; padding:24px; overflow-x:hidden; overflow-y:auto; background:rgba(72,82,72,.30); backdrop-filter:blur(6px); animation:announcementBackdrop .2s ease both; }
+.announcement-modal-backdrop .announcement-modal { width:min(590px,100%); max-height:min(90vh,780px); padding:27px 29px; overflow-y:auto; border:1px solid #f0ece6; border-radius:24px; background:linear-gradient(145deg,#fff 0%,#fff 72%,#fbfdf9 100%); box-shadow:0 24px 75px rgba(59,75,61,.19); animation:announcementModalIn .25s ease both; }
+.announcement-modal-backdrop .announcement-modal .modal-head { align-items:flex-start; gap:18px; margin-bottom:23px; padding-bottom:19px; border-bottom:1px solid #f0ece6; }
+.announcement-modal-backdrop .announcement-modal .eyebrow { display:inline-flex; margin-bottom:10px; padding:8px 12px; border-radius:10px; background:#edf5eb; color:#83a58b; font-size:10px; font-weight:800; letter-spacing:1.3px; }
+.announcement-modal-backdrop .announcement-modal .modal-head h2 { margin:0 0 8px; color:#89796f; font-size:25px; font-weight:780; letter-spacing:-.6px; }
+.announcement-modal-backdrop .announcement-modal .modal-head p { margin:0; color:#a99b91; font-size:12px; line-height:1.7; }
+.announcement-modal-backdrop .announcement-modal .close-button { flex:0 0 42px; width:42px; height:42px; border:1px solid #eee9e3; border-radius:13px; background:#fff; color:#a99b91; font-size:22px; }
+.announcement-modal-backdrop .announcement-modal form { display:grid; gap:15px; }
+.announcement-modal-backdrop .announcement-modal form .field { display:flex; flex-direction:column; gap:8px; }
+.announcement-modal-backdrop .announcement-modal form .field > span { color:#817b73; font-size:13px; font-weight:750; line-height:1.45; }
+.announcement-modal-backdrop .announcement-modal form .field input,
+.announcement-modal-backdrop .announcement-modal form .field textarea,
+.announcement-modal-backdrop .announcement-modal form .field select { width:100%; min-height:46px; padding:11px 14px; border:1px solid #e9e6df; border-radius:12px; outline:none; background:#fcfcfa; color:#6f796f; font:inherit; font-size:14px; transition:border-color .2s ease,box-shadow .2s ease,background .2s ease; }
+.announcement-modal-backdrop .announcement-modal form .field input,
+.announcement-modal-backdrop .announcement-modal form .field textarea { width:100%; min-height:46px; padding:11px 14px; border:1px solid #e9e6df; border-radius:12px; outline:none; background:#fcfcfa; color:#6f796f; font:inherit; font-size:14px; transition:border-color .2s ease,box-shadow .2s ease,background .2s ease; }
+.announcement-modal-backdrop .announcement-modal form .field textarea { min-height:118px; resize:vertical; line-height:1.7; }
+.announcement-modal-backdrop .announcement-modal form .field input:focus,
+.announcement-modal-backdrop .announcement-modal form .field textarea:focus,
+.announcement-modal-backdrop .announcement-modal form .field select:focus { border-color:#a7c5a8; background:#fff; box-shadow:0 0 0 3px rgba(145,180,154,.13); }
+.announcement-modal-backdrop .announcement-modal form .field input::placeholder,
+.announcement-modal-backdrop .announcement-modal form .field textarea::placeholder { color:#b5b3aa; }
+.announcement-modal-backdrop .announcement-modal form .field input:not([type="file"]),
+.announcement-modal-backdrop .announcement-modal form .field textarea,
+.announcement-modal-backdrop .announcement-modal form .field select { box-sizing:border-box; box-shadow:0 2px 8px rgba(103, 91, 78, .035); }
+.announcement-modal-backdrop .announcement-modal .combo-select-trigger { min-height:46px; padding:11px 14px; border-color:#e9e6df; border-radius:12px; background:#fcfcfa; color:#6f796f; font:inherit; font-size:14px; }
+.announcement-modal-backdrop .announcement-modal form .field input[type="file"] { box-sizing:border-box; min-height:48px; padding:8px 10px; border:1px solid #e5ddf5; border-radius:13px; background:#fcfaff; color:#817b92; font-size:12px; }
+.announcement-modal-backdrop .announcement-modal form .field input[type="file"]::file-selector-button { margin-right:10px; padding:8px 13px; border:1px solid #ded2f7; border-radius:9px; background:#f0eaff; color:#7b62be; font:inherit; font-weight:700; cursor:pointer; }
+.announcement-modal-backdrop .announcement-modal .announcement-form-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+.announcement-modal-backdrop .announcement-modal .modal-actions { gap:10px; margin-top:5px; padding-top:18px; border-top:1px solid #f0ece6; }
+.announcement-modal-backdrop .announcement-modal .modal-actions button { min-height:43px; padding:0 17px; border-radius:12px; font-size:12px; }
+.announcement-modal-backdrop .announcement-modal .modal-actions .subtle-button { border:1px solid #eee5dc; background:#f8f4ef; color:#a38e7d; }
+.announcement-modal-backdrop .announcement-modal .modal-actions .primary-button { border:1px solid #91b49a; background:linear-gradient(135deg,#91b49a,#7fa98a); color:#fff; box-shadow:0 5px 13px rgba(117,158,127,.16); }
+.announcement-modal-backdrop .announcement-modal .modal-actions button:hover:not(:disabled) { transform:translateY(-2px); }
+@keyframes announcementBackdrop { from { opacity:0; } to { opacity:1; } }
+@keyframes announcementModalIn { from { opacity:0; transform:translateY(12px) scale(.985); } to { opacity:1; transform:translateY(0) scale(1); } }
+.announcement-notices { display:grid; gap:10px; margin-bottom:16px; }
+.announcement-notice { display:flex; align-items:flex-start; gap:12px; padding:14px 16px; border:1px solid #e2ede0; border-radius:14px; background:linear-gradient(110deg,#f2f8ef,#fbfaf6); }
+.announcement-symbol { width:30px; height:30px; flex:0 0 30px; display:grid; place-items:center; border-radius:10px; background:#e2efe1; color:#78977e; font-weight:800; }
+.announcement-notice b { display:block; color:#45584a; font-size:12px; }
+.announcement-notice p { margin:5px 0; color:#748278; font-size:11px; line-height:1.7; white-space:pre-wrap; }
+.announcement-notice small { color:#9eaaa0; font-size:9px; }
+@media (max-width:800px) { .announcement-admin-list { grid-template-columns:1fr; } }
+@media (max-width:600px) { .announcement-hero { align-items:flex-start; flex-direction:column; padding:22px 18px; }.announcement-create-button { width:100%; }.announcement-admin-card { padding:17px; }.announcement-admin-card-head { align-items:flex-start; flex-direction:column; }.announcement-audience { text-align:left; }.announcement-modal-backdrop .announcement-modal { padding:22px 19px; border-radius:20px; }.announcement-modal-backdrop .announcement-modal .modal-head h2 { font-size:22px; }.announcement-modal-backdrop .announcement-modal .announcement-form-grid { grid-template-columns:1fr; }.announcement-modal-backdrop .announcement-modal .modal-actions { flex-wrap:wrap; }.announcement-modal-backdrop .announcement-modal .modal-actions button { flex:1; } }
+@media (prefers-reduced-motion:reduce) { .announcement-admin-page *, .announcement-admin-page *::before,.announcement-admin-page *::after { animation:none!important; transition:none!important; } }
+
+@media (prefers-reduced-motion:reduce) { .announcement-modal-backdrop, .announcement-modal-backdrop * { animation:none!important; transition:none!important; } }

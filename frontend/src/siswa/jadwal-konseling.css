@@ -1,0 +1,34 @@
+.student-counseling-page { display:flex; flex-direction:column; gap:20px; animation:studentScheduleIn .45s ease both; }
+.student-counseling-hero { display:flex; align-items:center; justify-content:space-between; gap:20px; min-height:145px; padding:28px 32px; border:1px solid #fff; border-radius:22px; background:linear-gradient(110deg,#e3f2e8 0%,#e9effc 55%,#f9e9e7 100%); box-shadow:0 10px 26px rgba(110,137,120,.07); }
+.student-counseling-hero .eyebrow { color:#86a992; font-size:10px; font-weight:800; letter-spacing:1.5px; }
+.student-counseling-hero h1 { margin:10px 0 6px; color:#385a49; font-size:27px; font-weight:800; letter-spacing:-.6px; }
+.student-counseling-hero p { margin:0; color:#7f9589; font-size:13px; line-height:1.65; }
+.student-counseling-total { flex:0 0 auto; padding:10px 15px; border:1px solid rgba(255,255,255,.8); border-radius:999px; background:rgba(255,255,255,.8); color:#638d73; font-size:11px; font-weight:750; }
+.student-counseling-section { padding:20px; border:1px solid #edf0eb; border-radius:18px; background:#fff; box-shadow:0 7px 24px rgba(82,103,87,.045); }
+.student-counseling-section-head { display:flex; align-items:center; justify-content:space-between; gap:12px; padding-bottom:15px; border-bottom:1px solid #eff2ee; }
+.student-counseling-section-head h2 { margin:0; color:#52685a; font-size:16px; font-weight:800; }
+.student-counseling-section-head p { margin:5px 0 0; color:#97a39a; font-size:11px; }
+.student-counseling-section-head > span { display:grid; min-width:29px; height:29px; place-items:center; border-radius:50%; background:#edf6ef; color:#6e9477; font-size:10px; font-weight:800; }
+.student-counseling-list { display:grid; gap:11px; padding-top:14px; }
+.student-session-card { display:flex; align-items:center; gap:15px; padding:15px; border:1px solid #edf1ed; border-radius:15px; background:#fff; transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease; animation:studentSessionIn .42s ease both; }
+.student-session-card:hover { transform:translateY(-2px); border-color:#dcebdd; box-shadow:0 8px 20px rgba(91,121,97,.08); }
+.student-session-date { display:flex; width:55px; height:59px; flex:0 0 55px; flex-direction:column; align-items:center; justify-content:center; border-radius:14px; background:#eaf4eb; color:#668e70; }
+.student-session-date b { font-size:19px; line-height:1; }
+.student-session-date small { margin-top:5px; font-size:9px; font-weight:700; }
+.student-session-info { min-width:0; flex:1; }
+.student-session-topic { display:block; color:#506457; font-size:13px; font-weight:800; }
+.student-session-meta { display:flex; flex-wrap:wrap; gap:7px 15px; margin-top:7px; color:#718479; font-size:10px; }
+.student-session-info > small { display:block; margin-top:7px; color:#9aa69d; font-size:9px; }
+.student-session-status { flex:none; padding:6px 9px; border-radius:999px; background:#edf6ef; color:#6c9676; font-size:9px; font-weight:800; }
+.student-session-status.complete { background:#e6f4ec; color:#579171; }
+.student-session-status.cancelled { background:#fff0ed; color:#c47d70; }
+.student-session-status.past { background:#f3f4f2; color:#88938a; }
+.student-counseling-empty { display:flex; min-height:195px; flex-direction:column; align-items:center; justify-content:center; padding:22px; text-align:center; }
+.student-counseling-empty > span { display:grid; width:46px; height:46px; place-items:center; margin-bottom:12px; border-radius:14px; background:#edf6ef; color:#83a98c; font-size:23px; }
+.student-counseling-empty b { color:#51665a; font-size:13px; }
+.student-counseling-empty p { margin:7px 0 0; color:#95a298; font-size:11px; }
+.student-counseling-error { padding:11px 14px; border:1px solid #f0d8d2; border-radius:11px; background:#fff3f0; color:#b16f63; font-size:12px; }
+@keyframes studentScheduleIn { from { opacity:0; transform:translateY(9px); } to { opacity:1; transform:translateY(0); } }
+@keyframes studentSessionIn { from { opacity:0; transform:translateY(6px); } to { opacity:1; transform:translateY(0); } }
+@media(max-width:650px) { .student-counseling-page { gap:14px; }.student-counseling-hero { align-items:flex-start; flex-direction:column; padding:22px; }.student-counseling-hero h1 { font-size:23px; }.student-counseling-section { padding:15px 12px; }.student-session-card { align-items:flex-start; flex-wrap:wrap; gap:11px; padding:12px; }.student-session-date { width:48px; height:52px; flex-basis:48px; }.student-session-info { flex-basis:calc(100% - 64px); }.student-session-status { margin-left:59px; } }
+@media(prefers-reduced-motion:reduce) { .student-counseling-page,.student-session-card { animation:none!important; transition:none!important; } }

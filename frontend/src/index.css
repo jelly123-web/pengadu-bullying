@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+html { min-width: 320px; min-height: 100%; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid #9bc8a9; outline-offset: 2px; }
+
+.app-crash-screen { min-height: 100vh; display: grid; place-items: center; padding: 24px; background: #f7faf7; color: #516459; }
+.app-crash-card { width: min(100%, 520px); padding: 32px; border: 1px solid #e4ece5; border-radius: 20px; background: #fff; box-shadow: 0 16px 45px rgba(62, 83, 67, .09); }
+.app-crash-mark { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 14px; background: #fff0d5; color: #a87932; font-size: 22px; font-weight: 700; }
+.app-crash-eyebrow { margin: 20px 0 6px; color: #84a28a; font-size: 11px; font-weight: 700; letter-spacing: 1.5px; }
+.app-crash-card h1 { margin: 0; color: #46584d; font-size: 23px; }
+.app-crash-card > p:not(.app-crash-eyebrow) { color: #77877d; line-height: 1.6; }
+.app-crash-card pre { max-height: 140px; overflow: auto; padding: 12px; border-radius: 9px; background: #f7f8f6; color: #7f6258; font: 12px/1.5 monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+.app-crash-card button { min-height: 42px; padding: 0 16px; border: 0; border-radius: 10px; background: #8daf95; color: #fff; font-weight: 700; }

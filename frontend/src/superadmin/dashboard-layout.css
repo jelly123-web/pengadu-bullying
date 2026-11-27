@@ -1,0 +1,124 @@
+/* Compact summary cards for the superadmin dashboard. */
+.admin-dashboard .admin-welcome {
+  min-height: 240px;
+  padding: 34px 40px;
+  margin-bottom: 30px;
+  border-radius: 24px;
+  background:
+    radial-gradient(circle at 90% 15%, #fbe5ce 0, transparent 25%),
+    radial-gradient(circle at 70% 100%, #dcecf7 0, transparent 32%),
+    linear-gradient(115deg, #e8f2e6, #fff5e8);
+}
+
+.admin-dashboard .admin-welcome .eyebrow {
+  color: #91b49a !important;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  font-weight: 750;
+}
+
+.admin-dashboard .admin-welcome .welcome-copy h1 {
+  color: #927f75 !important;
+  font-size: clamp(30px, 3vw, 38px);
+  font-weight: 750;
+}
+
+.admin-dashboard .admin-welcome .welcome-copy p {
+  color: #9f918a !important;
+  font-size: 12px;
+}
+
+header.topbar .breadcrumbs.admin-breadcrumbs strong {
+  color: #75837c !important;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.settings-nav-button {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 1px solid #e7ece8;
+  border-radius: 50%;
+  background: #fff;
+  color: #819087;
+  transition: background .2s ease, color .2s ease, border-color .2s ease;
+}
+
+.settings-nav-button:hover {
+  border-color: #cfe3d6;
+  background: #edf6ef;
+  color: #28785d;
+}
+
+.settings-nav-button:focus-visible {
+  outline: 3px solid #9bc8a9;
+  outline-offset: 2px;
+}
+
+.settings-nav-button svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.admin-dashboard .admin-welcome .welcome-sparkle {
+  display: none !important;
+}
+
+.admin-dashboard .admin-stat-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 10px !important;
+}
+
+.admin-dashboard .admin-stat-card {
+  min-height: 112px !important;
+  padding: 16px !important;
+  justify-content: flex-start !important;
+  gap: 8px !important;
+  border-radius: 15px !important;
+}
+
+.admin-dashboard .admin-stat-card > span:first-child {
+  padding-right: 30px;
+}
+
+.admin-dashboard .admin-stat-card .admin-stat-icon {
+  display: none !important;
+}
+
+.admin-dashboard .stat-tone-1 .admin-stat-icon { color: #749b7d !important; }
+.admin-dashboard .stat-tone-2 .admin-stat-icon { color: #bd8172 !important; }
+.admin-dashboard .stat-tone-3 .admin-stat-icon { color: #b1944b !important; }
+.admin-dashboard .stat-tone-4 .admin-stat-icon { color: #7198b4 !important; }
+.admin-dashboard .stat-tone-5 .admin-stat-icon { color: #b27e98 !important; }
+.admin-dashboard .stat-tone-6 .admin-stat-icon { color: #6f9f95 !important; }
+.admin-dashboard .stat-tone-7 .admin-stat-icon { color: #b1845e !important; }
+
+.admin-dashboard .admin-stat-card .admin-stat-icon svg {
+  width: 19px !important;
+  height: 19px !important;
+}
+
+.admin-dashboard .admin-stat-card .admin-stat-icon svg {
+  display: block !important;
+  width: 19px !important;
+  height: 19px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+@media (max-width: 1050px) {
+  .admin-dashboard .admin-stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}

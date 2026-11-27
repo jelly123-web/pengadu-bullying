@@ -1,0 +1,210 @@
+/* Shared Guru BK visual language across every Superadmin page. */
+.app-shell.role-superadmin .content-wrap {
+  --sa-ink: #536276;
+  --sa-muted: #98a3ae;
+  --sa-sage: #8fb99b;
+  --sa-border: #edf0ed;
+  color: var(--sa-ink);
+  background: #fff;
+}
+
+.app-shell.role-superadmin .content-wrap h1,
+.app-shell.role-superadmin .content-wrap h2,
+.app-shell.role-superadmin .content-wrap h3,
+.app-shell.role-superadmin .content-wrap .section-heading h2,
+.app-shell.role-superadmin .content-wrap .panel-heading h3 {
+  color: var(--sa-ink);
+}
+
+.app-shell.role-superadmin .content-wrap p,
+.app-shell.role-superadmin .content-wrap small,
+.app-shell.role-superadmin .content-wrap .eyebrow {
+  color: var(--sa-muted);
+}
+
+/* Keep the same mint, blue and rose welcome banner on every section. */
+.app-shell.role-superadmin .content-wrap .page-title-row,
+.app-shell.role-superadmin .content-wrap .kp-hero,
+.app-shell.role-superadmin .content-wrap .class-hero,
+.app-shell.role-superadmin .content-wrap .settings-banner,
+.app-shell.role-superadmin .content-wrap .restore-heading,
+.app-shell.role-superadmin .content-wrap .admin-welcome {
+  border-color: rgba(255,255,255,.85);
+  border-radius: 24px;
+  background: linear-gradient(115deg,#e0f1e6 0%,#e9edff 58%,#fce8e5 100%) !important;
+}
+
+.app-shell.role-superadmin .content-wrap .report-dashboard-hero,
+.app-shell.role-superadmin .content-wrap .announcement-hero {
+  border: 1px solid rgba(255,255,255,.85);
+  border-radius: 24px;
+  background: linear-gradient(115deg,#e0f1e6 0%,#e9edff 58%,#fce8e5 100%) !important;
+}
+
+.app-shell.role-superadmin .content-wrap .report-dashboard-hero h1,
+.app-shell.role-superadmin .content-wrap .announcement-hero h1 {
+  color: #496b5a !important;
+}
+
+.app-shell.role-superadmin .content-wrap .report-dashboard-hero p,
+.app-shell.role-superadmin .content-wrap .announcement-hero p {
+  color: #799485 !important;
+}
+
+.app-shell.role-superadmin .content-wrap .announcement-create-button,
+.app-shell.role-superadmin .content-wrap .report-action-excel {
+  border-color: transparent;
+  border-radius: 12px;
+  background: linear-gradient(135deg,#a9c9ac,#89b497);
+  box-shadow: 0 6px 16px rgba(120,160,132,.16);
+}
+
+.app-shell.role-superadmin .content-wrap .announcement-admin-card,
+.app-shell.role-superadmin .content-wrap .report-summary-panel,
+.app-shell.role-superadmin .content-wrap .report-monthly-panel,
+.app-shell.role-superadmin .content-wrap .report-data-panel,
+.app-shell.role-superadmin .content-wrap .report-period-filter {
+  border-color: #edf0ed;
+  border-radius: 20px;
+  background-color: #fff;
+  box-shadow: 0 6px 22px rgba(120,135,155,.045);
+}
+
+.app-shell.role-superadmin .content-wrap .report-total-card {
+  border-color: rgba(255,255,255,.9);
+  border-radius: 20px;
+  background: linear-gradient(140deg,#e5e8ff,#f0efff) !important;
+}
+
+.app-shell.role-superadmin .content-wrap .report-total-card span,
+.app-shell.role-superadmin .content-wrap .report-total-card strong {
+  color: #536276;
+}
+
+.app-shell.role-superadmin .content-wrap .report-summary-fill,
+.app-shell.role-superadmin .content-wrap .report-month-track i {
+  background: linear-gradient(90deg,#aeb5e9,#c5c9f4);
+}
+.app-shell.role-superadmin .content-wrap .report-summary-fill.fill-1 { background: linear-gradient(90deg,#edc49a,#f8d9b8); }
+.app-shell.role-superadmin .content-wrap .report-summary-fill.fill-2 { background: linear-gradient(90deg,#98d2c1,#b8e4d7); }
+.app-shell.role-superadmin .content-wrap .report-summary-fill.fill-3 { background: linear-gradient(90deg,#e8b4c1,#f2cbd4); }
+
+.app-shell.role-superadmin .content-wrap .manajemen-kelas-page .class-hero {
+  background: linear-gradient(115deg,#e0f1e6 0%,#e9edff 58%,#fce8e5 100%) !important;
+}
+.app-shell.role-superadmin .content-wrap .manajemen-kelas-page .class-hero-copy h1 { color:#496b5a !important; }
+.app-shell.role-superadmin .content-wrap .manajemen-kelas-page .class-hero-copy p { color:#799485 !important; }
+.app-shell.role-superadmin .content-wrap .manajemen-kelas-page .class-summary-card.summary-total { background:linear-gradient(140deg,#e5e8ff,#f0efff) !important; color:#68719f !important; }
+.app-shell.role-superadmin .content-wrap .manajemen-kelas-page .class-summary-card.summary-smp { background:linear-gradient(140deg,#fff0d5,#fff6e8) !important; color:#b18a50 !important; }
+.app-shell.role-superadmin .content-wrap .manajemen-kelas-page .class-summary-card.summary-smk { background:linear-gradient(140deg,#d9f1e9,#edf8f3) !important; color:#63957d !important; }
+.app-shell.role-superadmin .content-wrap .manajemen-kelas-page .class-entry { border-color:#edf0ed !important; border-radius:18px !important; background:#fff !important; box-shadow:0 5px 16px rgba(120,135,155,.04); }
+.app-shell.role-superadmin .content-wrap .manajemen-kelas-page .class-entry:hover { border-color:#dfece1 !important; background:#fcfdfc !important; box-shadow:0 8px 20px rgba(120,135,155,.07); }
+.app-shell.role-superadmin .content-wrap .manajemen-kelas-page .class-entry-copy b { color:#536276 !important; }
+.app-shell.role-superadmin .content-wrap .manajemen-kelas-page .class-entry-copy small { color:#98a3ae !important; }
+.app-shell.role-superadmin .content-wrap .manajemen-kelas-page .class-entry-icon { background:#e5e8ff !important; color:#8c94cf !important; }
+.app-shell.role-superadmin .content-wrap .manajemen-kelas-page .class-entry-icon.level-smk { background:#d9f1e9 !important; color:#63957d !important; }
+.app-shell.role-superadmin .content-wrap .manajemen-kelas-page .class-list-topline h2 { color:#536276 !important; }
+.app-shell.role-superadmin .content-wrap .manajemen-kelas-page .class-total-pill { background:#e5f4ed !important; color:#63957d !important; }
+.app-shell.role-superadmin .content-wrap .manajemen-kelas-page .class-list-controls .class-add-button { background:linear-gradient(135deg,#a9c9ac,#89b497) !important; }
+
+.app-shell.role-superadmin .content-wrap .announcement-admin-card:hover {
+  border-color: #dfece1;
+  box-shadow: 0 12px 28px rgba(120,135,155,.08);
+}
+.app-shell.role-superadmin .content-wrap .announcement-publish-status.draft { background:#fff4df; color:#b18a50; }
+.app-shell.role-superadmin .content-wrap .announcement-publish-status.published { background:#e5f4ed; color:#63957d; }
+
+.app-shell.role-superadmin .content-wrap .page-title-row h1,
+.app-shell.role-superadmin .content-wrap .kp-hero h1,
+.app-shell.role-superadmin .content-wrap .class-hero h1,
+.app-shell.role-superadmin .content-wrap .settings-banner h3,
+.app-shell.role-superadmin .content-wrap .restore-heading h1 {
+  color: #496b5a !important;
+}
+
+/* Shared white panels, cards and lists. */
+.app-shell.role-superadmin .content-wrap .panel,
+.app-shell.role-superadmin .content-wrap .settings-card,
+.app-shell.role-superadmin .content-wrap .kp-user-card,
+.app-shell.role-superadmin .content-wrap .category-admin-card,
+.app-shell.role-superadmin .content-wrap .restore-item,
+.app-shell.role-superadmin .content-wrap .audit-log-card,
+.app-shell.role-superadmin .content-wrap .activity-log-card {
+  border: 1px solid var(--sa-border);
+  border-radius: 20px;
+  background-color: #fff;
+  box-shadow: 0 6px 22px rgba(120,135,155,.045);
+}
+
+.app-shell.role-superadmin .content-wrap .panel:hover,
+.app-shell.role-superadmin .content-wrap .kp-user-card:hover,
+.app-shell.role-superadmin .content-wrap .category-admin-card:hover,
+.app-shell.role-superadmin .content-wrap .restore-item:hover {
+  border-color: #dfece1;
+  box-shadow: 0 12px 28px rgba(120,135,155,.08);
+}
+
+/* Fields use the same rounded, calm controls as Guru BK forms. */
+.app-shell.role-superadmin .content-wrap input:not([type="checkbox"]):not([type="radio"]):not([type="color"]):not([type="file"]),
+.app-shell.role-superadmin .content-wrap select,
+.app-shell.role-superadmin .content-wrap textarea {
+  border-color: #e4ebe5;
+  border-radius: 11px;
+  background-color: #fff;
+  color: #536276;
+}
+
+.app-shell.role-superadmin .content-wrap input:focus,
+.app-shell.role-superadmin .content-wrap select:focus,
+.app-shell.role-superadmin .content-wrap textarea:focus {
+  border-color: #a9c9b1;
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(180,210,181,.15);
+}
+
+.app-shell.role-superadmin .content-wrap input::placeholder,
+.app-shell.role-superadmin .content-wrap textarea::placeholder {
+  color: #a0aab4;
+  font-weight: 400;
+}
+
+/* Use the Guru BK sage action color for primary controls throughout. */
+.app-shell.role-superadmin .content-wrap .primary-button,
+.app-shell.role-superadmin .content-wrap .kp-add-button,
+.app-shell.role-superadmin .content-wrap .restore-button,
+.app-shell.role-superadmin .content-wrap .class-add-button {
+  border-color: transparent;
+  border-radius: 12px;
+  background: linear-gradient(135deg,#a9c9ac,#89b497);
+  color: #fff;
+  box-shadow: 0 6px 16px rgba(120,160,132,.16);
+}
+
+.app-shell.role-superadmin .content-wrap .primary-button:hover,
+.app-shell.role-superadmin .content-wrap .kp-add-button:hover,
+.app-shell.role-superadmin .content-wrap .restore-button:hover,
+.app-shell.role-superadmin .content-wrap .class-add-button:hover {
+  background: linear-gradient(135deg,#91b99a,#79a987);
+  box-shadow: 0 9px 21px rgba(120,160,132,.23);
+}
+
+.app-shell.role-superadmin .content-wrap .admin-table thead,
+.app-shell.role-superadmin .content-wrap .admin-table th,
+.app-shell.role-superadmin .content-wrap .report-table-head {
+  background: #f6f8fa;
+  color: #8492a3;
+}
+
+.app-shell.role-superadmin .content-wrap .admin-table td,
+.app-shell.role-superadmin .content-wrap .report-table-row {
+  border-color: #edf0f2;
+}
+
+@media (max-width: 650px) {
+  .app-shell.role-superadmin .content-wrap .page-title-row,
+  .app-shell.role-superadmin .content-wrap .kp-hero,
+  .app-shell.role-superadmin .content-wrap .class-hero,
+  .app-shell.role-superadmin .content-wrap .settings-banner {
+    border-radius: 20px;
+  }
+}

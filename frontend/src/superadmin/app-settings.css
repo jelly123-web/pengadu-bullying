@@ -1,0 +1,57 @@
+.app-settings-page {
+  --st-text:#9f918a; --st-heading:#927f75; --st-muted:#bdb0a9; --st-border:#f1ebe7;
+  width:100%; min-height:100%; padding:28px 32px 42px; color:var(--st-text); background:transparent;
+  animation:settingsFadeIn .5s ease both;
+}
+.app-settings-page .settings-heading { margin-bottom:25px; }
+.app-settings-page .settings-heading .eyebrow { display:inline-block; margin-bottom:9px; color:#b5a69b; font-size:10px; font-weight:800; letter-spacing:1.8px; }
+.app-settings-page .settings-heading h2 { margin:0; color:var(--st-heading); font-size:26px; font-weight:750; letter-spacing:-.8px; }
+.app-settings-page .settings-heading p { margin:8px 0 0; color:var(--st-muted); font-size:12px; line-height:1.7; }
+.app-settings-page .settings-banner { position:relative; display:flex; align-items:center; min-height:120px; padding:25px 30px; margin-bottom:25px; overflow:hidden; border:1px solid rgba(255,255,255,.7); border-radius:21px; background:linear-gradient(110deg,#dcebdd 0%,#fff0c9 38%,#f9ddd4 72%,#f1dce6 100%); }
+.app-settings-page .settings-banner::before,.app-settings-page .settings-banner::after { position:absolute; border-radius:50%; background:rgba(255,255,255,.3); content:""; pointer-events:none; }
+.app-settings-page .settings-banner::before { width:170px; height:170px; right:70px; top:-105px; }
+.app-settings-page .settings-banner::after { width:110px; height:110px; right:-25px; bottom:-65px; }
+.app-settings-page .settings-banner-eyebrow { position:relative; z-index:1; display:inline-block; margin-bottom:8px; color:#83a58b; font-size:10px; font-weight:800; letter-spacing:1.6px; }
+.app-settings-page .settings-banner h3 { position:relative; z-index:1; margin:0 0 8px; color:#927f75; font-size:24px; font-weight:750; }
+.app-settings-page .settings-banner p { position:relative; z-index:1; margin:0; color:#a29287; font-size:12px; }
+.app-settings-page .settings-card { position:relative; width:100%; max-width:920px; padding:30px; border:1px solid var(--st-border); border-radius:20px; background:#fff; box-shadow:0 7px 25px rgba(159,145,138,.055); animation:settingsCardIn .65s ease both; transition:box-shadow .3s ease,transform .3s ease; }
+.app-settings-page .settings-card:hover { box-shadow:0 13px 32px rgba(159,145,138,.09); transform:translateY(-2px); }
+.app-settings-page .settings-section-title { margin:0 0 20px; color:var(--st-heading); font-size:17px; font-weight:750; }
+.app-settings-page .field { display:flex; flex-direction:column; gap:9px; margin-bottom:22px; }
+.app-settings-page .field > span:first-child { color:#927f75; font-size:12px; font-weight:700; }
+.app-settings-page .field input:not([type=file]):not([type=color]) { width:100%; height:46px; padding:0 14px; border:1px solid #efeae5; border-radius:11px; outline:none; color:#8f8279; background:#fffefc; font:12px 'DM Sans',sans-serif; transition:all .25s ease; }
+.app-settings-page .field input::placeholder { color:#c1b8b0; }
+.app-settings-page .field input:not([type=file]):not([type=color]):hover { border-color:#d6e7d8; background:#fff; }
+.app-settings-page .field input:not([type=file]):not([type=color]):focus { border-color:#a9c9ad; background:#fff; box-shadow:0 0 0 4px rgba(180,210,181,.15); }
+.app-settings-page .settings-logo-area { display:flex; align-items:center; gap:20px; padding:18px; margin-bottom:22px; border:1px dashed #e7ded6; border-radius:15px; background:#fffcf9; transition:all .3s ease; }
+.app-settings-page .settings-logo-area:hover { border-color:#c7ddc9; background:#fbfaf5; }
+.app-settings-page .logo-preview { display:flex; flex:0 0 90px; align-items:center; justify-content:center; width:90px; height:90px; overflow:hidden; border:1px solid #e8f0e7; border-radius:18px; color:#91b49a; background:#dcebdd; font-size:30px; font-weight:750; transition:transform .3s ease; }
+.app-settings-page .logo-preview:hover { transform:rotate(-3deg) scale(1.04); }
+.app-settings-page .logo-preview img { width:100%; height:100%; padding:8px; object-fit:contain; }
+.app-settings-page .settings-logo-area > div:last-child { display:flex; min-width:0; flex-direction:column; align-items:flex-start; gap:8px; }
+.app-settings-page .settings-logo-area > div:last-child { display:none; }
+.app-settings-page .settings-logo-area small { color:#b3a69d; font-size:11px; line-height:1.6; }
+.app-settings-page .settings-banner-photo-field { padding:18px; margin-bottom:22px; border:1px dashed #e7ded6; border-radius:15px; background:#fffcf9; }
+.app-settings-page .settings-banner-photo-field .field { margin:0; }
+.app-settings-page .settings-banner-photo-preview { display:block; width:min(100%,260px); height:auto; aspect-ratio:26 / 19; margin:2px 0 5px; border:1px solid #eee8e2; border-radius:12px; object-fit:cover; }
+.app-settings-page .settings-banner-photo-actions { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+.app-settings-page .settings-banner-photo-actions .photo-picker { display:inline-flex; align-items:center; padding:9px 14px; border:1px solid #dfebdd; border-radius:8px; color:#829f87; background:#eaf3e9; font-size:10px; font-weight:750; cursor:pointer; }
+.app-settings-page .settings-banner-photo-actions .photo-picker input { display:none; }
+.app-settings-page .settings-banner-photo-field small { color:#b3a69d; font-size:11px; line-height:1.6; }
+.app-settings-page input[type=file] { max-width:100%; color:#a79a91; font-size:10px; }
+.app-settings-page input[type=file]::file-selector-button { padding:9px 14px; margin-right:9px; border:1px solid #dfebdd; border-radius:8px; color:#829f87; background:#eaf3e9; font-size:10px; font-weight:750; cursor:pointer; }
+.app-settings-page .settings-color-row,.app-settings-page .settings-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.app-settings-page .settings-color-row .field { margin-bottom:18px; }
+.app-settings-page .settings-color-area { display:flex; align-items:center; gap:13px; width:100%; min-width:0; padding:10px 12px; border:1px solid #f0eae4; border-radius:12px; background:#fffcf9; }
+.app-settings-page .settings-color-area input[type=color] { width:45px; height:45px; padding:4px; border:1px solid #eee8e2; border-radius:10px; background:#fff; cursor:pointer; }
+.app-settings-page .settings-color-info { color:#927f75; font:650 12px 'DM Sans',sans-serif; }
+.app-settings-page .settings-service { padding-top:4px; margin-top:5px; border-top:1px solid #f1ece7; }
+.app-settings-page .settings-service h3 { margin:21px 0 17px; color:#927f75; font-size:16px; font-weight:750; }
+.app-settings-page .settings-form-footer { display:flex; justify-content:flex-end; padding-top:22px; margin-top:10px; border-top:1px solid #f1ece7; }
+.app-settings-page .settings-form-footer .primary-button { min-height:45px; padding:0 23px; border:0; border-radius:11px; color:#fff; background:linear-gradient(135deg,#a9c9ac,#89b497); box-shadow:0 5px 14px rgba(145,180,154,.2); font-size:12px; font-weight:750; transition:all .25s ease; }
+.app-settings-page .settings-form-footer .primary-button:hover { background:linear-gradient(135deg,#91b99a,#79a987); box-shadow:0 8px 19px rgba(145,180,154,.28); transform:translateY(-2px); }
+@keyframes settingsFadeIn { from { opacity:0; } to { opacity:1; } }
+@keyframes settingsCardIn { from { opacity:0; transform:translateY(16px); } to { opacity:1; transform:translateY(0); } }
+@media(max-width:768px) { .app-settings-page { padding:22px 18px 32px; }.app-settings-page .settings-card { padding:24px 21px; } }
+@media(max-width:560px) { .app-settings-page { padding:17px 12px 28px; }.app-settings-page .settings-banner { min-height:100px; padding:20px; }.app-settings-page .settings-card { padding:21px 16px; border-radius:16px; }.app-settings-page .settings-grid,.app-settings-page .settings-color-row { grid-template-columns:1fr; gap:10px; }.app-settings-page .settings-logo-area { align-items:flex-start; flex-direction:column; }.app-settings-page .logo-preview { width:76px; height:76px; flex-basis:76px; }.app-settings-page .settings-form-footer { justify-content:stretch; }.app-settings-page .settings-form-footer .primary-button { width:100%; } }
+@media(prefers-reduced-motion:reduce) { .app-settings-page *, .app-settings-page *::before,.app-settings-page *::after { animation:none!important; transition:none!important; } }

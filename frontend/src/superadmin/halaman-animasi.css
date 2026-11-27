@@ -1,0 +1,122 @@
+/* Animasi masuk halus untuk halaman administrasi. */
+@keyframes adminPageEnter {
+  from { opacity:0; transform:translateY(9px); }
+  to { opacity:1; transform:translateY(0); }
+}
+
+@keyframes adminItemEnter {
+  from { opacity:0; transform:translateY(10px); }
+  to { opacity:1; transform:translateY(0); }
+}
+
+.kelola-pengguna-page,
+.data-pengaduan-page,
+.kategori-bullying-page,
+.admin-report-dashboard,
+.notification-center-page,
+.activity-logs-page,
+.announcement-admin-page,
+.app-settings-page,
+.profile-edit-page {
+  animation:adminPageEnter .42s ease both;
+}
+
+.kelola-pengguna-page .kp-hero,
+.kelola-pengguna-page .kp-list-heading,
+.kelola-pengguna-page .kp-list-toolbar,
+.kelola-pengguna-page .kp-search,
+.data-pengaduan-page .page-title-row,
+.data-pengaduan-page .report-filters,
+.data-pengaduan-page .reports-result-count,
+.data-pengaduan-page .admin-report-list,
+.kategori-bullying-page .page-title-row,
+.admin-report-dashboard .report-dashboard-hero,
+.admin-report-dashboard .report-period-filter,
+.admin-report-dashboard .report-total-card,
+.notification-center-page .page-title-row,
+.notification-center-page .notification-list,
+.activity-logs-page > .page-title-row,
+.activity-logs-page .activity-log-toolbar,
+.activity-logs-page .activity-log-empty,
+.announcement-admin-page .announcement-hero,
+.announcement-admin-page .announcement-list-heading,
+.announcement-admin-page .announcement-admin-card,
+.announcement-admin-page .announcement-empty,
+.app-settings-page .settings-banner,
+.app-settings-page .settings-card,
+.profile-edit-page > .page-title-row,
+.profile-edit-page .profile-edit-card {
+  animation:adminItemEnter .42s ease both;
+}
+
+.kelola-pengguna-page .kp-hero,
+.data-pengaduan-page .page-title-row,
+.kategori-bullying-page .page-title-row,
+.admin-report-dashboard .report-dashboard-hero,
+.notification-center-page .page-title-row { animation-delay:.03s; }
+
+.activity-logs-page > .page-title-row { animation-delay:.03s; }
+.activity-logs-page .activity-log-toolbar { animation-delay:.07s; }
+.activity-logs-page .activity-log-card { animation:adminItemEnter .42s ease both; }
+.activity-logs-page .activity-log-card:nth-child(2) { animation-delay:.05s; }
+.activity-logs-page .activity-log-card:nth-child(3) { animation-delay:.1s; }
+.activity-logs-page .activity-log-card:nth-child(4) { animation-delay:.15s; }
+.activity-logs-page .activity-log-card:nth-child(n+5) { animation-delay:.2s; }
+
+.announcement-admin-page .announcement-hero { animation-delay:.03s; }
+.announcement-admin-page .announcement-admin-card:nth-child(2) { animation-delay:.06s; }
+.announcement-admin-page .announcement-admin-card:nth-child(3) { animation-delay:.12s; }
+.announcement-admin-page .announcement-admin-card:nth-child(4) { animation-delay:.18s; }
+.announcement-admin-page .announcement-admin-card:nth-child(n+5) { animation-delay:.22s; }
+
+.app-settings-page .settings-banner,
+.profile-edit-page > .page-title-row { animation-delay:.03s; }
+.app-settings-page .settings-card { animation-delay:.08s; }
+.profile-edit-page .profile-edit-card:nth-child(1) { animation-delay:.07s; }
+.profile-edit-page .profile-edit-card:nth-child(2) { animation-delay:.13s; }
+
+.kelola-pengguna-page .kp-user-card,
+.kategori-bullying-page .category-admin-card,
+.notification-center-page .notification-item {
+  animation:adminItemEnter .42s ease both;
+}
+
+.kelola-pengguna-page .kp-user-card:nth-child(2),
+.kategori-bullying-page .category-admin-card:nth-child(2),
+.notification-center-page .notification-item:nth-child(2) { animation-delay:.06s; }
+.kelola-pengguna-page .kp-user-card:nth-child(3),
+.kategori-bullying-page .category-admin-card:nth-child(3),
+.notification-center-page .notification-item:nth-child(3) { animation-delay:.12s; }
+.kelola-pengguna-page .kp-user-card:nth-child(4),
+.kategori-bullying-page .category-admin-card:nth-child(4),
+.notification-center-page .notification-item:nth-child(4) { animation-delay:.18s; }
+.kelola-pengguna-page .kp-user-card:nth-child(n+5),
+.kategori-bullying-page .category-admin-card:nth-child(n+5),
+.notification-center-page .notification-item:nth-child(n+5) { animation-delay:.22s; }
+
+.data-pengaduan-page .admin-report-table tbody tr,
+.admin-report-dashboard .report-summary-panel,
+.admin-report-dashboard .report-monthly-panel,
+.admin-report-dashboard .report-data-panel {
+  animation:adminItemEnter .42s ease both;
+}
+
+.admin-report-dashboard .report-summary-grid > :nth-child(2) { animation-delay:.06s; }
+.admin-report-dashboard .report-summary-grid > :nth-child(3) { animation-delay:.12s; }
+.admin-report-dashboard .report-summary-grid > :nth-child(4) { animation-delay:.18s; }
+
+.data-pengaduan-page .admin-report-table tbody tr:hover { transition:background .2s ease; }
+.admin-report-dashboard .report-summary-panel,
+.admin-report-dashboard .report-monthly-panel,
+.admin-report-dashboard .report-data-panel { transition:transform .22s ease,box-shadow .22s ease; }
+.admin-report-dashboard .report-summary-panel:hover,
+.admin-report-dashboard .report-monthly-panel:hover,
+.admin-report-dashboard .report-data-panel:hover { transform:translateY(-2px); box-shadow:0 10px 26px rgba(73,100,78,.08); }
+
+@media (prefers-reduced-motion:reduce) {
+  .kelola-pengguna-page,.data-pengaduan-page,.kategori-bullying-page,.admin-report-dashboard,.notification-center-page,.activity-logs-page,.announcement-admin-page,.app-settings-page,.profile-edit-page,
+  .kelola-pengguna-page *,.data-pengaduan-page *,.kategori-bullying-page *,.admin-report-dashboard *,.notification-center-page *,.activity-logs-page *,.announcement-admin-page *,.app-settings-page *,.profile-edit-page * {
+    animation:none !important;
+    transition:none !important;
+  }
+}

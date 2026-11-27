@@ -1,0 +1,45 @@
+.student-status-page { display:flex; flex-direction:column; gap:20px; animation:studentStatusEnter .45s ease both; }
+.student-status-hero { display:flex; align-items:center; justify-content:space-between; gap:20px; min-height:145px; padding:28px 32px; border:1px solid #fff; border-radius:22px; background:linear-gradient(110deg,#e3f2e8 0%,#e9effc 55%,#f9e9e7 100%); box-shadow:0 10px 26px rgba(110,137,120,.07); }
+.student-status-hero .eyebrow { color:#86a992; font-size:10px; font-weight:800; letter-spacing:1.5px; }
+.student-status-hero h1 { margin:10px 0 6px; color:#385a49; font-size:27px; font-weight:800; letter-spacing:-.6px; }
+.student-status-hero p { margin:0; color:#7f9589; font-size:13px; line-height:1.65; }
+.student-status-count { flex:0 0 auto; padding:10px 16px; border:1px solid rgba(255,255,255,.8); border-radius:999px; background:rgba(255,255,255,.78); color:#638d73; font-size:12px; font-weight:750; }
+.student-status-legend { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; }
+.student-status-legend-step { display:flex; align-items:center; gap:11px; min-height:67px; padding:12px 14px; border:1px solid #edf0eb; border-radius:15px; background:#fff; }
+.student-status-legend-step > span { display:grid; width:34px; height:34px; flex:0 0 34px; place-items:center; border-radius:11px; background:#edf6ef; color:#75a083; font-size:11px; font-weight:800; }
+.student-status-legend-step b,.student-status-legend-step small { display:block; }
+.student-status-legend-step b { color:#54685b; font-size:11px; }
+.student-status-legend-step small { margin-top:4px; color:#98a49b; font-size:9px; line-height:1.35; }
+.student-status-list { display:grid; gap:16px; }
+.student-status-card { position:relative; padding:23px 25px 18px; overflow:hidden; border:1px solid #e9e2f7; border-radius:20px; background:linear-gradient(135deg,#fff 0%,#fff 76%,#fcf9ff 100%); box-shadow:0 10px 30px rgba(101,79,143,.07); animation:studentStatusCardIn .48s ease both; transition:transform .2s ease,box-shadow .2s ease; }
+.student-status-card::before { position:absolute; top:0; left:0; width:4px; height:100%; background:linear-gradient(#a887ee,#e99ac4); content:""; }
+.student-status-card:hover { transform:translateY(-2px); box-shadow:0 14px 34px rgba(101,79,143,.11); }
+.student-status-card-head { display:flex; align-items:center; justify-content:space-between; gap:16px; padding-bottom:17px; border-bottom:1px solid #f0ebf8; }
+.student-status-id { color:#8d6ee0; font-size:12px; font-weight:850; letter-spacing:.7px; }
+.student-status-card-head h2 { margin:6px 0 4px; color:#4f6456; font-size:20px; font-weight:800; }
+.student-status-card-head p { margin:0; color:#96a299; font-size:13px; }
+.student-status-timeline { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:0; padding:23px 0 15px; margin:0; list-style:none; }
+.student-status-timeline li { position:relative; display:flex; align-items:flex-start; gap:9px; min-width:0; padding-right:12px; color:#b1bbb3; }
+.student-status-timeline li::after { content:""; position:absolute; top:17px; left:40px; right:0; height:2px; background:#ece8f4; }
+.student-status-timeline li:last-child::after { display:none; }
+.student-status-timeline li.reached::after { background:#c6dfcb; }
+.student-status-marker { position:relative; z-index:1; display:grid; width:34px; height:34px; flex:0 0 34px; place-items:center; border:1px solid #e9e3f4; border-radius:50%; background:#f8f5fd; color:#aaa0bd; font-size:12px; font-weight:850; }
+.student-status-timeline li.reached .student-status-marker { border-color:#d5e9d8; background:#edf6ef; color:#6f9b79; }
+.student-status-timeline li.current .student-status-marker { border-color:#9c7ce8; background:linear-gradient(135deg,#a583eb,#c291e6); color:#fff; box-shadow:0 0 0 4px #f1ebfc; }
+.student-status-timeline li b,.student-status-timeline li small { display:block; }
+.student-status-timeline li b { margin-top:2px; color:#a1aca3; font-size:13px; }
+.student-status-timeline li.reached b { color:#5d7966; }
+.student-status-timeline li.current b { color:#7056ad; }
+.student-status-timeline li small { margin-top:5px; color:#a1a0ad; font-size:11px; line-height:1.45; }
+.student-status-detail { display:flex; align-items:center; gap:7px; margin-top:1px; padding:8px 0 0; border:0; background:transparent; color:#8a69d7; font:inherit; font-size:13px; font-weight:800; cursor:pointer; }
+.student-status-detail span { transition:transform .2s ease; }
+.student-status-detail:hover span { transform:translateX(3px); }
+.student-status-empty { display:flex; min-height:230px; flex-direction:column; align-items:center; justify-content:center; padding:22px; border:1px solid #edf0eb; border-radius:18px; background:#fff; text-align:center; }
+.student-status-empty > span { display:grid; width:48px; height:48px; place-items:center; margin-bottom:13px; border-radius:15px; background:#edf6ef; color:#83a98c; font-size:23px; }
+.student-status-empty b { color:#51665a; font-size:14px; }
+.student-status-empty p { margin:7px 0 0; color:#95a298; font-size:12px; }
+@keyframes studentStatusEnter { from { opacity:0; transform:translateY(9px); } to { opacity:1; transform:translateY(0); } }
+@keyframes studentStatusCardIn { from { opacity:0; transform:translateY(7px); } to { opacity:1; transform:translateY(0); } }
+@media(max-width:850px) { .student-status-legend { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:620px) { .student-status-page { gap:14px; }.student-status-hero { align-items:flex-start; flex-direction:column; padding:22px; }.student-status-hero h1 { font-size:23px; }.student-status-legend { grid-template-columns:1fr; gap:8px; }.student-status-card { padding:16px 14px; }.student-status-timeline { grid-template-columns:1fr; gap:0; padding:16px 0 12px; }.student-status-timeline li { min-height:48px; padding:0 0 12px; }.student-status-timeline li::after { top:28px; bottom:0; left:13px; right:auto; width:2px; height:auto; }.student-status-timeline li:last-child { min-height:30px; }.student-status-timeline li:last-child::after { display:none; }.student-status-timeline li small { margin-top:3px; } }
+@media(prefers-reduced-motion:reduce) { .student-status-page,.student-status-card,.student-status-detail span { animation:none!important; transition:none!important; } }

@@ -1,0 +1,634 @@
+/* App branding and navbar customization */
+.app-shell {
+  --dashboard-hero-background:
+    radial-gradient(circle at 90% 15%, #fbe5ce 0, transparent 25%),
+    radial-gradient(circle at 70% 100%, #dcecf7 0, transparent 32%),
+    linear-gradient(115deg, #e8f2e6, #fff5e8);
+}
+
+.admin-dashboard .admin-welcome,
+.manajemen-kelas-page .class-hero,
+.kelola-pengguna-page .kp-hero,
+.kategori-bullying-page .page-title-row,
+.notification-center-page .page-title-row,
+.report-dashboard-hero {
+  background: var(--dashboard-hero-background);
+}
+
+.app-shell.role-superadmin .content-wrap .page-title-row {
+  position: relative;
+  min-height: 150px;
+  align-items: center;
+  margin: 0 0 25px;
+  padding: 26px 30px;
+  overflow: hidden;
+  border: 1px solid #edf1e9;
+  border-radius: 22px;
+  background: var(--dashboard-hero-background);
+}
+
+.app-shell.role-superadmin .content-wrap .page-title-row h1 {
+  color: #927f75;
+}
+
+.app-shell.role-superadmin .content-wrap .page-title-row p {
+  color: #9f918a;
+}
+
+.app-shell.role-superadmin .content-wrap .page-title-row .eyebrow {
+  color: #91b49a;
+}
+
+.app-shell.role-superadmin .content-wrap .panel,
+.app-shell.role-superadmin .content-wrap .stat-card,
+.app-shell.role-superadmin .content-wrap .kp-stat-card,
+.app-shell.role-superadmin .content-wrap .admin-stat-card,
+.app-shell.role-superadmin .content-wrap .report-total-card {
+  background: #fff !important;
+}
+
+.app-shell.role-superadmin .content-wrap .kp-stat-card,
+.app-shell.role-superadmin .content-wrap .admin-stat-card,
+.app-shell.role-superadmin .content-wrap .report-total-card {
+  border: 1px solid #edf1e9;
+}
+
+/* Dashboard statistics use the pastel palette from the reference design. */
+.app-shell.role-superadmin .content-wrap .admin-dashboard .admin-stat-card.stat-tone-0 { background:#e9e0f4 !important; }
+.app-shell.role-superadmin .content-wrap .admin-dashboard .admin-stat-card.stat-tone-1 { background:#dcebdd !important; }
+.app-shell.role-superadmin .content-wrap .admin-dashboard .admin-stat-card.stat-tone-2 { background:#f9ddd5 !important; }
+.app-shell.role-superadmin .content-wrap .admin-dashboard .admin-stat-card.stat-tone-3 { background:#fff0c9 !important; }
+.app-shell.role-superadmin .content-wrap .admin-dashboard .admin-stat-card.stat-tone-4 { background:#dcecf7 !important; }
+.app-shell.role-superadmin .content-wrap .admin-dashboard .admin-stat-card.stat-tone-5 { background:#f0dce7 !important; }
+.app-shell.role-superadmin .content-wrap .admin-dashboard .admin-stat-card.stat-tone-6 { background:#d7efeb !important; }
+.app-shell.role-superadmin .content-wrap .admin-dashboard .admin-stat-card.stat-tone-7 { background:#f9e5cf !important; }
+
+.app-shell.role-superadmin .content-wrap .kelola-pengguna-page .kp-stat-card.sage {
+  background:#f0dce7 !important;
+  border-color:transparent;
+  color:#b27e98;
+}
+
+.app-shell.role-superadmin .content-wrap .kelola-pengguna-page .kp-stat-card.butter {
+  background:#e9e0f4 !important;
+  border-color:transparent;
+  color:#7a65b5;
+}
+
+.app-shell.role-superadmin .content-wrap .kelola-pengguna-page .kp-stat-card.sky {
+  background:#dcecf7 !important;
+  border-color:transparent;
+  color:#7198b4;
+}
+
+.app-shell.role-superadmin .content-wrap .admin-dashboard .admin-stat-card {
+  position: relative;
+  overflow: hidden;
+  animation: none !important;
+  transition: box-shadow .25s ease;
+}
+
+.app-shell.role-superadmin .content-wrap .admin-dashboard .admin-stat-card::after {
+  animation: dashboardStatBubble 3s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.app-shell.role-superadmin .content-wrap .admin-dashboard .admin-stat-card:nth-child(2)::after { animation-delay: -.4s; }
+.app-shell.role-superadmin .content-wrap .admin-dashboard .admin-stat-card:nth-child(3)::after { animation-delay: -.8s; }
+.app-shell.role-superadmin .content-wrap .admin-dashboard .admin-stat-card:nth-child(4)::after { animation-delay: -1.2s; }
+.app-shell.role-superadmin .content-wrap .admin-dashboard .admin-stat-card:nth-child(5)::after { animation-delay: -.6s; }
+.app-shell.role-superadmin .content-wrap .admin-dashboard .admin-stat-card:nth-child(6)::after { animation-delay: -1s; }
+.app-shell.role-superadmin .content-wrap .admin-dashboard .admin-stat-card:nth-child(7)::after { animation-delay: -1.4s; }
+.app-shell.role-superadmin .content-wrap .admin-dashboard .admin-stat-card:nth-child(8)::after { animation-delay: -1.8s; }
+
+.app-shell.role-superadmin .content-wrap .admin-dashboard .admin-stat-card:hover {
+  box-shadow: 0 12px 24px rgba(95, 86, 78, .12);
+}
+
+@keyframes dashboardStatBubble {
+  0%, 100% { opacity: .45; transform: scale(1); }
+  50% { opacity: .8; transform: scale(1.22); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app-shell.role-superadmin .content-wrap .admin-dashboard .admin-stat-card {
+    animation: none;
+    transition: none;
+  }
+  .app-shell.role-superadmin .content-wrap .admin-dashboard .admin-stat-card::after {
+    animation: none;
+  }
+}
+
+/* Daftar Kelas uses its own white card and pastel summary colors. */
+.app-shell.role-superadmin .content-wrap .manajemen-kelas-page .panel.admin-report-list.class-management-card {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+.app-shell.role-superadmin .content-wrap .manajemen-kelas-page .class-hero {
+  background:
+    radial-gradient(circle at 90% 15%, #fbe5ce 0, transparent 25%),
+    radial-gradient(circle at 70% 100%, #dcecf7 0, transparent 32%),
+    linear-gradient(115deg, #e8f2e6, #fff5e8) !important;
+}
+
+.app-shell.role-superadmin .content-wrap .manajemen-kelas-page .class-summary-card.summary-total {
+  background: #f0dce7 !important;
+  color: #b27e98;
+  border: 0;
+}
+
+.app-shell.role-superadmin .content-wrap .manajemen-kelas-page .class-summary-card.summary-smp {
+  background: #e9e0f4 !important;
+  color: #7a65b5;
+  border: 0;
+}
+
+.app-shell.role-superadmin .content-wrap .manajemen-kelas-page .class-summary-card.summary-smk {
+  background: #dcecf7 !important;
+  color: #7198b4;
+  border: 0;
+}
+
+.app-shell .main-area,
+.app-shell .content-wrap {
+  background: var(--app-background, #fff);
+}
+
+.app-shell .sidebar {
+  background: var(--app-sidebar-background, #fff);
+}
+
+.app-shell .brand-mark {
+  display: grid;
+  width: 39px;
+  height: 39px;
+  flex: 0 0 39px;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 13px 13px 13px 4px;
+  background: var(--app-primary, #287a62);
+  box-shadow: 0 5px 12px #287a6230;
+  color: white;
+  font: 800 21px 'Manrope', sans-serif;
+}
+
+.app-shell .brand-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.app-shell .sidebar-menu.active {
+  background: color-mix(in srgb, var(--app-primary, #287a62) 11%, white);
+  color: var(--app-primary, #287a62);
+}
+
+.app-shell .primary-button {
+  background: var(--app-primary, #287a62);
+}
+
+.app-shell .primary-button:hover {
+  background: color-mix(in srgb, var(--app-primary, #287a62) 82%, black);
+}
+
+.app-shell.role-siswa .primary-button,
+.app-shell.role-siswa .primary-button:hover,
+.app-shell.role-siswa .primary-button:focus,
+.app-shell.role-siswa .primary-button:active {
+  color: #fff !important;
+  background: linear-gradient(120deg, #a98bf5, #f1a3c0) !important;
+}
+
+/* Keep every student workspace page in the same pastel violet theme. */
+.app-shell.role-siswa {
+  --student-ink: #5b5474;
+  --student-ink-strong: #3e3856;
+  --student-muted: #9690ad;
+  --student-line: #eee8fa;
+  --student-violet: #a98bf5;
+  --student-violet-deep: #8a67e8;
+  --student-violet-soft: #f1ebff;
+  --student-pink-soft: #fff0f6;
+  font-family: 'Nunito', 'Quicksand', 'Segoe UI', sans-serif;
+}
+.app-shell.role-siswa :is(.student-history-hero,.student-status-hero,.student-counseling-hero,.student-info-hero,.student-profile-hero,.chat-hero) {
+  border-color: #fff !important;
+  background: linear-gradient(115deg, #fff2f7 0%, #f3eeff 48%, #e7f2ff 100%) !important;
+  box-shadow: 0 12px 30px rgba(151, 130, 220, .11) !important;
+}
+.app-shell.role-siswa :is(.student-history-hero h1,.student-status-hero h1,.student-counseling-hero h1,.student-info-hero h1,.student-profile-hero h1,.chat-hero h1) {
+  color: var(--student-ink-strong) !important;
+  font-family: 'Quicksand', 'Nunito', sans-serif !important;
+}
+.app-shell.role-siswa :is(.student-history-hero .eyebrow,.student-status-hero .eyebrow,.student-counseling-hero .eyebrow,.student-info-eyebrow,.student-profile-eyebrow,.chat-hero .eyebrow) { color: var(--student-violet-deep) !important; }
+.app-shell.role-siswa :is(.student-history-hero p,.student-status-hero p,.student-counseling-hero p,.student-info-hero p,.student-profile-hero p,.chat-hero p) { color: #85809c !important; }
+.app-shell.role-siswa :is(.student-history-count,.student-status-count,.student-counseling-total,.student-info-count,.chat-online-badge) { color: var(--student-violet-deep) !important; }
+.app-shell.role-siswa :is(.student-history-tools,.student-history-panel,.student-status-legend-step,.student-status-card,.student-counseling-section,.student-session-card,.student-announcement-card,.student-announcement-empty,.student-profile-card,.notification-center-page .notification-list,.chat-workspace) {
+  border-color: var(--student-line) !important;
+  box-shadow: 0 8px 25px rgba(151, 130, 220, .075) !important;
+}
+.app-shell.role-siswa :is(.student-history-tools,.student-history-panel,.student-status-legend-step,.student-status-card,.student-counseling-section,.student-session-card,.student-announcement-card,.student-announcement-empty,.student-profile-card,.notification-center-page .notification-list,.chat-workspace) { background-color: #fff !important; }
+.app-shell.role-siswa :is(.student-history-tools label,.student-status-legend-step b,.student-counseling-section-head h2,.student-session-topic,.student-announcement-content h2,.student-profile-card-heading h2,.notification-center-page .notification-item b,.chat-thread-head b,.chat-list-heading,.chat-empty b) { color: var(--student-ink-strong) !important; }
+.app-shell.role-siswa :is(.student-history-tools input,.student-password-card .field input,.chat-report-context select,.chat-compose-row textarea) {
+  border-color: #e8e0f8 !important;
+  background-color: #fdfcff !important;
+  color: var(--student-ink) !important;
+}
+.app-shell.role-siswa :is(.student-history-tools input:focus,.student-password-card .field input:focus,.chat-report-context select:focus,.chat-compose-row textarea:focus) { border-color: #b9a2f4 !important; box-shadow: 0 0 0 4px rgba(169, 139, 245, .14) !important; }
+.app-shell.role-siswa :is(.student-history-table th,.student-history-table td,.student-status-card-head,.student-profile-card-heading) { border-color: #f0ebfa !important; }
+.app-shell.role-siswa .student-history-table th { background: #faf8ff !important; color: #9189a9 !important; }
+.app-shell.role-siswa .student-history-table td { color: var(--student-muted) !important; }
+.app-shell.role-siswa .student-history-table tbody tr:hover { background: #fdfbff !important; }
+.app-shell.role-siswa :is(.student-report-id,.student-history-detail,.student-status-id,.student-status-detail) { color: var(--student-violet-deep) !important; }
+.app-shell.role-siswa :is(.student-report-category,.student-history-empty-icon,.student-status-legend-step > span,.student-status-marker,.student-status-empty > span,.student-counseling-section-head > span,.student-session-date,.student-session-status,.student-counseling-empty > span,.student-announcement-mark,.student-announcement-empty > span,.student-profile-number,.student-notification-center .notification-icon,.chat-avatar,.chat-list-heading span,.chat-empty > span) {
+  background: var(--student-violet-soft) !important;
+  color: var(--student-violet-deep) !important;
+}
+.app-shell.role-siswa :is(.student-history-empty b,.student-status-empty b,.student-counseling-empty b,.student-announcement-empty b) { color: var(--student-ink-strong) !important; }
+.app-shell.role-siswa :is(.student-history-empty p,.student-status-empty p,.student-counseling-empty p,.student-announcement-empty p) { color: var(--student-muted) !important; }
+.app-shell.role-siswa :is(.student-session-meta,.student-session-info > small,.student-announcement-meta,.student-announcement-content p,.student-profile-card-heading p,.student-photo-copy span,.student-photo-copy small,.student-identity-list dt,.student-password-card .field > span:first-child,.student-notification-center .notification-item small,.chat-thread-head small,.chat-conversation-copy small,.chat-list-empty,.chat-empty p,.chat-composer > small) { color: var(--student-muted) !important; }
+.app-shell.role-siswa .student-session-card:hover,.app-shell.role-siswa .student-announcement-card:hover { border-color: #ded4fa !important; box-shadow: 0 12px 26px rgba(151, 130, 220, .14) !important; }
+.app-shell.role-siswa .student-profile-number.password-number { background: #fff0f6 !important; color: #d276a0 !important; }
+.app-shell.role-siswa :is(.student-profile-primary,.student-profile-secondary,.chat-compose-row button) {
+  border-color: transparent !important;
+  border-radius: 999px !important;
+  background: linear-gradient(120deg, #a98bf5, #f1a3c0) !important;
+  color: #fff !important;
+}
+.app-shell.role-siswa :is(.student-profile-primary:hover:not(:disabled),.student-profile-secondary:hover,.student-history-detail:hover,.student-status-detail:hover,.chat-compose-row button:hover:not(:disabled)) { filter: saturate(1.08); box-shadow: 0 8px 18px rgba(190, 140, 240, .22); }
+.app-shell.role-siswa :is(.student-history-detail,.student-status-detail) { color: var(--student-violet-deep) !important; }
+.app-shell.role-siswa .student-photo-form { border-color: var(--student-line) !important; background: #fbf9ff !important; }
+.app-shell.role-siswa .student-identity-list > .field { border-color: var(--student-line) !important; background: #fdfcff !important; }
+.app-shell.role-siswa .student-password-hint { border: 1px solid #f4e4f0; background: #fff5f8 !important; color: #a87993 !important; }
+.app-shell.role-siswa .notification-center-page .page-title-row { padding: 26px 30px; border: 1px solid #fff; border-radius: 22px; background: linear-gradient(115deg, #fff2f7, #f3eeff 48%, #e7f2ff) !important; box-shadow: 0 12px 30px rgba(151, 130, 220, .11); }
+.app-shell.role-siswa .notification-center-page .page-title-row h1 { color: var(--student-ink-strong) !important; font: 700 27px 'Quicksand', 'Nunito', sans-serif !important; }
+.app-shell.role-siswa .notification-center-page .page-title-row .eyebrow { color: var(--student-violet-deep) !important; }
+.app-shell.role-siswa .notification-center-page .page-title-row p { color: #85809c !important; }
+.app-shell.role-siswa .chat-hero { font-family: 'Nunito', 'Quicksand', sans-serif; }
+.app-shell.role-siswa .chat-workspace { border-radius: 22px !important; }
+.app-shell.role-siswa .chat-conversation-list { border-color: var(--student-line) !important; background: #fcfaff !important; }
+.app-shell.role-siswa .chat-conversation-item:hover,.app-shell.role-siswa .chat-conversation-item.active { background: var(--student-violet-soft) !important; }
+.app-shell.role-siswa .chat-conversation-copy b,.app-shell.role-siswa .chat-message-bubble { color: var(--student-ink-strong) !important; }
+.app-shell.role-siswa .chat-messages { background: linear-gradient(180deg,#fff 0%,#fcfaff 100%) !important; }
+.app-shell.role-siswa .chat-message-bubble { border-color: #e8e0f8 !important; background: #f7f3ff !important; }
+.app-shell.role-siswa .chat-message-row.mine .chat-message-bubble { border-color: #ead8f4 !important; background: #fff0f6 !important; }
+.app-shell.role-siswa .chat-composer { border-color: var(--student-line) !important; }
+.app-shell.role-siswa .chat-thread-head { border-color: var(--student-line) !important; }
+
+.top-navbar {
+  position: sticky;
+  z-index: 100;
+  top: 0;
+  display: flex;
+  width: 100%;
+  height: 74px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 34px 0 40px;
+  box-sizing: border-box;
+  border-bottom: 1px solid #e9eee9;
+  background: #fff;
+  transition: box-shadow .3s ease;
+}
+
+.top-navbar:hover {
+  box-shadow: 0 4px 18px rgba(65, 87, 69, .035);
+}
+
+.top-navbar .navbar-title {
+  margin: 0;
+  color: #718477;
+  font-size: 18px;
+  font-weight: 650;
+  letter-spacing: -.35px;
+}
+
+header.topbar.top-navbar .breadcrumbs.navbar-title strong {
+  color: #718477;
+  font-size: 18px;
+  font-weight: 650;
+  letter-spacing: -.35px;
+}
+
+.top-navbar .navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.top-navbar .navbar-icon-button {
+  display: flex;
+  width: 42px;
+  height: 42px;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 1px solid #eee9e4;
+  border-radius: 14px;
+  background: #fff;
+  color: #9c8d83;
+  cursor: pointer;
+  transition: all .25s ease;
+}
+
+.top-navbar .navbar-icon-button:hover {
+  transform: translateY(-2px);
+  border-color: #dce8dc;
+  background: #f5f8f3;
+  color: #66816b;
+}
+
+.top-navbar .navbar-icon-button svg {
+  width: 21px;
+  height: 21px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.top-navbar .navbar-settings {
+  width: 42px;
+  height: 42px;
+  border-color: #e5ebe5;
+  border-radius: 50%;
+  color: #839489;
+}
+
+.top-navbar .navbar-profile {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-height: 50px;
+  padding: 5px 12px 5px 6px;
+  border: 1px solid #edf1ed;
+  border-radius: 16px;
+  background: #fff;
+  cursor: pointer;
+  text-align: left;
+  transition: background .22s ease, border-color .22s ease, box-shadow .22s ease, transform .22s ease;
+}
+
+.top-navbar .navbar-profile:hover {
+  transform: translateY(-1px);
+  border-color: #dcebdd;
+  background: #fbfdfb;
+  box-shadow: 0 6px 16px rgba(120, 150, 130, .08);
+}
+
+.top-navbar .navbar-avatar {
+  display: flex;
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: #e3f0e9;
+  color: #42816a;
+  font-size: 14px;
+  font-weight: 700;
+  transition: all .25s ease;
+}
+
+.top-navbar .navbar-avatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+}
+
+.top-navbar .navbar-profile:hover .navbar-avatar {
+  transform: scale(1.05);
+  background: #d6e9dc;
+}
+
+.top-navbar .navbar-user-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.top-navbar .navbar-user-name {
+  color: #26372d;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.top-navbar .navbar-user-role {
+  margin: 0;
+  color: #9ba69e;
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.top-navbar .navbar-chevron {
+  display: grid;
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
+  place-items: center;
+  margin-left: 5px;
+  color: #87948b;
+  transition: transform .25s ease;
+}
+
+.top-navbar .navbar-chevron svg {
+  display: block;
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.top-navbar .navbar-profile:hover .navbar-chevron {
+  transform: translateY(2px);
+  color: #66816b;
+}
+
+.top-navbar .logout {
+  min-height: 38px;
+  padding: 0 13px;
+  border: 1px solid #f3e6e1;
+  border-radius: 12px;
+  background: #fffaf8;
+  color: #ad867a;
+  font-weight: 650;
+  cursor: pointer;
+  transition: background .2s ease, border-color .2s ease, color .2s ease;
+}
+
+.top-navbar .logout:hover {
+  border-color: #efdbd4;
+  background: #fbf0ec;
+  color: #a66e60;
+}
+
+@media (max-width: 768px) {
+  .top-navbar {
+    height: 66px;
+    padding: 0 16px;
+  }
+
+  .top-navbar .navbar-title,
+  header.topbar.top-navbar .breadcrumbs.navbar-title strong {
+    font-size: 15px;
+  }
+
+  .top-navbar .navbar-right {
+    gap: 9px;
+  }
+
+  .top-navbar .navbar-icon-button,
+  .top-navbar .navbar-settings {
+    width: 36px;
+    height: 36px;
+    border-radius: 11px;
+  }
+
+  .top-navbar .navbar-settings {
+    border-radius: 50%;
+  }
+
+  .top-navbar .navbar-avatar {
+    width: 36px;
+    height: 36px;
+    flex-basis: 36px;
+    border-radius: 12px;
+  }
+
+  .top-navbar .navbar-user-info,
+  .top-navbar .navbar-chevron {
+    display: none;
+  }
+}
+
+@media (max-width: 700px) {
+  .app-shell.role-superadmin .content-wrap .page-title-row {
+    min-height: 0;
+    align-items: stretch;
+    gap: 14px;
+    padding: 22px 18px;
+  }
+}
+
+@media (max-width: 420px) {
+  .top-navbar {
+    padding: 0 11px;
+  }
+
+  .top-navbar .navbar-right {
+    gap: 6px;
+  }
+}
+
+/* Student pages share one violet palette across every student account. */
+.app-shell.role-siswa {
+  --side-bg: #fcfaff;
+  --side-text: #82789a;
+  --side-muted: #a99fc0;
+  --side-border: #eee8f8;
+  --side-sage: #f1ebff;
+  --side-sage-dark: #8969d8;
+  --side-icon-bg: #f7f3ff;
+}
+
+.app-shell.role-siswa .sidebar {
+  background: #fcfaff !important;
+  border-right-color: #eee8f8 !important;
+}
+
+.app-shell.role-siswa .sidebar .sidebar-menu {
+  color: #887e99;
+}
+
+.app-shell.role-siswa .sidebar .sidebar-menu:hover {
+  background: #f8f5ff !important;
+  color: #8060d0 !important;
+}
+
+.app-shell.role-siswa .sidebar .sidebar-menu:hover .sidebar-icon {
+  background: #eee7ff !important;
+  color: #8060d0 !important;
+}
+
+.app-shell.role-siswa .sidebar .sidebar-menu.active {
+  background: #f1ebff !important;
+  border-color: #e7ddff !important;
+  color: #7958cf !important;
+  box-shadow: 0 4px 14px rgba(137, 105, 216, .09) !important;
+}
+
+.app-shell.role-siswa .sidebar .sidebar-menu.active::before {
+  background: #a78aea !important;
+}
+
+.app-shell.role-siswa .sidebar .sidebar-menu.active .sidebar-icon {
+  background: #e7ddff !important;
+  color: #7958cf !important;
+}
+
+.app-shell.role-siswa .sidebar .sidebar-bottom {
+  border-top-color: #eee8f8 !important;
+}
+
+.app-shell.role-siswa .student-notification-center .page-title-row > .primary-button {
+  min-height: 46px;
+  padding: 0 22px;
+  border: 1px solid #d8c9fb !important;
+  border-radius: 16px !important;
+  background: linear-gradient(115deg, #aa8aef, #e69acb) !important;
+  color: #fff !important;
+  box-shadow: 0 8px 20px rgba(169, 139, 245, .2) !important;
+  font-weight: 750;
+}
+
+.app-shell.role-siswa .student-notification-center .page-title-row > .primary-button:hover {
+  filter: brightness(1.04);
+  transform: translateY(-1px);
+}
+
+.app-shell.role-siswa .chat-composer {
+  padding: 14px 18px 13px !important;
+  background: #fff !important;
+}
+
+.app-shell.role-siswa .chat-report-context {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.app-shell.role-siswa .chat-compose-row {
+  align-items: stretch;
+  gap: 11px;
+}
+
+.app-shell.role-siswa .chat-compose-row textarea {
+  min-height: 58px;
+  padding: 14px 16px;
+  border-radius: 15px !important;
+  background: #fdfbff !important;
+  line-height: 1.5;
+}
+
+.app-shell.role-siswa .chat-compose-row button {
+  min-width: 102px;
+  min-height: 46px;
+  align-self: flex-end;
+  border-radius: 999px !important;
+  background: linear-gradient(115deg, #aa8aef, #e69acb) !important;
+}
+
+.app-shell.role-siswa .chat-compose-row button:disabled {
+  opacity: .72 !important;
+}
+

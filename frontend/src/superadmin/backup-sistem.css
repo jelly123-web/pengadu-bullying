@@ -1,0 +1,49 @@
+/* =========================================
+   BACKUP SISTEM - SAHABATCARE
+========================================= */
+.backup-sistem-page {
+  --bs-heading:#927f75; --bs-text:#9f918a; --bs-muted:#b5a69d; --bs-border:#eee9e4; --bs-sage:#91b49a;
+  width:100%; animation:bsFadeIn .5s ease both;
+}
+.backup-sistem-page .page-title-row { margin-bottom:23px; padding:25px 20px; border-radius:21px; background:linear-gradient(115deg,#f2f8ef,#fbfaf6); }
+.backup-sistem-page .eyebrow { margin-bottom:9px; color:#88aa8d; font-size:10px; font-weight:800; letter-spacing:1.5px; }
+.backup-sistem-page .page-title-row h1 { margin:0 0 8px; color:var(--bs-heading); font-size:25px; font-weight:750; }
+.backup-sistem-page .page-title-row p { margin:0; color:#ae9f95; font-size:12px; line-height:1.7; }
+
+.backup-sistem-page .backup-message,.backup-sistem-page .backup-error { display:flex; align-items:flex-start; gap:10px; margin-bottom:17px; padding:14px 16px; border-radius:13px; font-size:12px; line-height:1.6; animation:bsSlideIn .3s ease both; }
+.backup-sistem-page .backup-message { border:1px solid #d8eadb; background:#edf7ed; color:#638e6d; }
+.backup-sistem-page .backup-error { border:1px solid #f0dcd5; background:#fff1ec; color:#bd8274; }
+
+.backup-sistem-page .backup-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:17px; margin-bottom:20px; }
+.backup-sistem-page .backup-card { position:relative; display:flex; flex-direction:column; align-items:flex-start; min-height:290px; padding:23px; overflow:hidden; border:1px solid #eee9e4; border-radius:19px; background:#fff; box-shadow:0 5px 20px rgba(170,150,135,.045); transition:all .28s ease; }
+.backup-sistem-page .backup-card:hover { transform:translateY(-4px); border-color:#dce8da; box-shadow:0 12px 26px rgba(150,160,135,.09); }
+.backup-sistem-page .backup-card::after { position:absolute; top:-45px; right:-45px; width:125px; height:125px; border-radius:50%; background:#f5f8f1; content:""; pointer-events:none; }
+.backup-sistem-page .backup-card:nth-child(2)::after { background:#f1f6fa; }
+.backup-sistem-page .backup-icon { position:relative; z-index:1; display:grid; place-items:center; width:49px; height:49px; margin-bottom:18px; border-radius:15px; background:#e5f0e3; color:#7fa185; font-size:25px; font-weight:700; transition:transform .3s ease; }
+.backup-sistem-page .backup-card:nth-child(2) .backup-icon { background:#e3edf5; color:#82a4bb; }
+.backup-sistem-page .backup-card:hover .backup-icon { transform:rotate(-7deg) scale(1.06); }
+.backup-sistem-page .backup-card h2 { margin:0 0 10px; color:#405047; font-size:16px; font-weight:750; }
+.backup-sistem-page .backup-card p { margin:0 0 20px; color:#a99b91; font-size:11px; line-height:1.85; }
+.backup-sistem-page .backup-card .primary-button { display:inline-flex; align-items:center; justify-content:center; min-height:42px; margin-top:auto; padding:0 19px; border:0; border-radius:11px; background:#91b49a; color:#fff; font-size:11px; font-weight:750; cursor:pointer; transition:all .25s ease; }
+.backup-sistem-page .backup-card .primary-button:hover:not(:disabled) { transform:translateY(-2px); background:#7da88a; box-shadow:0 6px 15px rgba(125,169,137,.2); }
+.backup-sistem-page .backup-card .primary-button:disabled { opacity:.55; cursor:not-allowed; }
+
+.backup-sistem-page .backup-restore-actions { display:flex; align-items:stretch; gap:10px; width:100%; margin-top:auto; }
+.backup-sistem-page .backup-file-picker { display:inline-flex; flex:0 0 40%; align-items:center; justify-content:center; gap:8px; min-width:0; min-height:42px; margin:0; padding:0 10px; border:1px dashed #b9d0df; border-radius:11px; background:#f1f7fb; color:#7e9fb5; font-size:11px; font-weight:700; cursor:pointer; transition:.25s ease; }
+.backup-sistem-page .backup-file-picker:hover { border-color:#8eafc4; background:#e8f2f8; transform:translateY(-2px); }
+.backup-sistem-page .backup-file-picker input { display:none; }
+.backup-sistem-page .backup-restore-actions .primary-button { flex:1; min-width:0; margin-top:0; padding:0 10px; white-space:nowrap; }
+.backup-sistem-page .backup-file-info { display:flex; flex-direction:column; gap:5px; width:100%; margin-bottom:13px; padding:12px; border:1px solid #e1ece0; border-radius:11px; background:#f6faf4; animation:bsSlideIn .3s ease both; }
+.backup-sistem-page .backup-file-info b { overflow-wrap:anywhere; color:#718f75; font-size:11px; }
+.backup-sistem-page .backup-file-info small { color:#a49c8d; font-size:10px; line-height:1.6; }
+
+.backup-sistem-page .backup-notice { position:relative; padding:19px 20px 19px 23px; overflow:hidden; border:1px solid #f1e7d4; border-radius:16px; background:#fffbf1; }
+.backup-sistem-page .backup-notice::before { position:absolute; top:0; bottom:0; left:0; width:4px; background:#e8cf94; content:""; }
+.backup-sistem-page .backup-notice b { display:block; margin-bottom:7px; color:#a58c5d; font-size:12px; font-weight:750; }
+.backup-sistem-page .backup-notice p { margin:0; color:#a99b85; font-size:11px; line-height:1.85; }
+
+@keyframes bsFadeIn { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:translateY(0); } }
+@keyframes bsSlideIn { from { opacity:0; transform:translateY(7px); } to { opacity:1; transform:translateY(0); } }
+@media (max-width:800px) { .backup-sistem-page .backup-grid { grid-template-columns:1fr; } .backup-sistem-page .backup-card { min-height:260px; } }
+@media (max-width:500px) { .backup-sistem-page .page-title-row { padding:20px 15px; } .backup-sistem-page .page-title-row h1 { font-size:21px; } .backup-sistem-page .backup-card { padding:18px; } .backup-sistem-page .backup-notice { padding:16px 15px 16px 19px; } .backup-sistem-page .backup-restore-actions { flex-direction:column; } .backup-sistem-page .backup-restore-actions .primary-button,.backup-sistem-page .backup-restore-actions .backup-file-picker { flex:auto; width:100%; min-height:42px; white-space:normal; } .backup-sistem-page .backup-card > .primary-button { width:100%; } }
+@media (prefers-reduced-motion:reduce) { .backup-sistem-page *, .backup-sistem-page *::before, .backup-sistem-page *::after { animation:none !important; transition:none !important; } }

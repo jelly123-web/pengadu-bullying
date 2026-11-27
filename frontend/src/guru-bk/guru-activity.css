@@ -1,0 +1,59 @@
+.guru-bk-activity-page { background: #fff; }
+.guru-bk-activity-page .guru-bk-welcome { justify-content: space-between; background: linear-gradient(110deg,#e0f1e6 0%,#e9edff 58%,#fce8e5 100%); }
+.guru-bk-activity-page .guru-bk-welcome .welcome-copy { flex: 1 1 auto; }
+.guru-bk-activity-page .guru-bk-welcome::after { content: none; }
+.guru-activity-count { flex: 0 0 auto; padding: 9px 13px; border: 1px solid rgba(255,255,255,.8); border-radius: 999px; background: rgba(255,255,255,.8); color: #6f967b; font-size: 10px; font-weight: 750; }
+.guru-announcement-list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; }
+.guru-announcement-list > .guru-activity-empty { grid-column: 1 / -1; width: 100%; }
+.guru-announcement-card { display: flex; gap: 14px; min-width: 0; padding: 20px; border: 1px solid #edf0ed; border-radius: 18px; background: #fff; box-shadow: 0 7px 21px rgba(100,120,110,.04); animation: guruActivityFade .4s ease both; transition: border-color .2s ease,box-shadow .2s ease; }
+.guru-announcement-card:hover { border-color: #dfece1; box-shadow: 0 11px 25px rgba(100,120,110,.075); }
+.guru-announcement-icon,.guru-notification-icon { display: grid; width: 42px; height: 42px; flex: 0 0 auto; place-items: center; border-radius: 14px; background: #e6f2e8; color: #79a083; }
+.guru-announcement-icon svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.guru-announcement-copy { min-width: 0; flex: 1; }
+.guru-announcement-meta { display: flex; justify-content: space-between; gap: 8px; color: #88a58e; font-size: 9px; }
+.guru-announcement-meta span { font-weight: 750; }
+.guru-announcement-meta time { flex: 0 0 auto; color: #9aa5a0; }
+.guru-announcement-copy h2 { margin: 10px 0 7px; color: #536276; font-size: 15px; }
+.guru-announcement-copy p { margin: 0; color: #758494; font-size: 11px; line-height: 1.7; white-space: pre-wrap; }
+.guru-activity-empty { display: flex; min-height: 230px; flex-direction: column; align-items: center; justify-content: center; padding: 20px; border: 1px solid #edf0ed; border-radius: 18px; background: #fff; text-align: center; }
+.guru-activity-empty>span { display: grid; width: 46px; height: 46px; margin-bottom: 12px; place-items: center; border-radius: 15px; background: #edf5ef; color: #81a48a; }
+.guru-activity-empty svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.guru-activity-empty b { color: #536276; font-size: 13px; }
+.guru-activity-empty p { margin: 6px 0 0; color: #98a3ae; font-size: 10px; }
+.guru-notification-summary { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 12px; }
+.guru-notification-stat { display: flex; min-height: 88px; flex-direction: column; justify-content: space-between; gap: 8px; padding: 15px 17px; border: 1px solid #fff; border-radius: 16px; background: #f0efff; animation: guruActivityFade .4s ease both; }
+.guru-notification-stat span { color: #758494; font-size: 10px; font-weight: 700; }
+.guru-notification-stat b { color: #536276; font-size: 23px; line-height: 1; }
+.guru-notification-stat.stat-verify { background: #fff4df; }.guru-notification-stat.stat-counseling { background: #e5f4ed; }.guru-notification-stat.stat-update { background: #f9e8ed; }
+.guru-notification-list { overflow: hidden; border: 1px solid #edf0ed; border-radius: 18px; background: #fff; box-shadow: 0 7px 22px rgba(100,120,110,.04); }
+.guru-notification-item { display: flex; align-items: center; gap: 13px; width: 100%; padding: 15px 18px; border: 0; border-bottom: 1px solid #f0f1f3; background: #fff; color: inherit; font: inherit; text-align: left; cursor: pointer; animation: guruActivityFade .4s ease both; }
+.guru-notification-item:nth-child(2) { animation-delay: .04s; }.guru-notification-item:nth-child(3) { animation-delay: .08s; }.guru-notification-item:nth-child(4) { animation-delay: .12s; }
+.guru-notification-item:last-child { border-bottom: 0; }
+.guru-notification-item:hover { background: #fcfdfc; }
+.guru-notification-icon { background: #e6f2e8; color: #79a083; }
+.guru-notification-icon svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.guru-notification-icon.tone-verify,.guru-notification-tag.tone-verify { background: #fff3df; color: #b18a50; }
+.guru-notification-icon.tone-counseling,.guru-notification-tag.tone-counseling { background: #e5f4ed; color: #63957d; }
+.guru-notification-icon.tone-update,.guru-notification-tag.tone-update { background: #f9e8ed; color: #ad7788; }
+.guru-notification-copy { min-width: 0; flex: 1; }
+.guru-notification-copy>div { display: flex; align-items: center; gap: 7px; margin-bottom: 5px; }
+.guru-notification-tag { display: inline-block; padding: 4px 7px; border-radius: 999px; background: #edf5ef; color: #719779; font-size: 9px; font-weight: 750; }
+.guru-notification-code { color: #88959e; font-size: 9px; font-weight: 700; }
+.guru-notification-copy>b { display: block; overflow: hidden; color: #536276; font-size: 11px; font-weight: 700; text-overflow: ellipsis; white-space: nowrap; }
+.guru-notification-copy>small { display: block; margin-top: 5px; color: #98a3ae; font-size: 9px; }
+.guru-notification-open-label { min-height: 33px; display: inline-flex; align-items: center; flex: 0 0 auto; padding: 0 11px; border: 1px solid #deebe1; border-radius: 9px; background: #f3f8f3; color: #6f967b; font-size: 9px; font-weight: 750; }
+.guru-notification-item:hover .guru-notification-open-label { background: #e6f1e8; }
+.navbar-notification-link { position: relative; }
+.navbar-notification-link>span { position: absolute; top: -4px; right: -4px; display: grid; min-width: 16px; height: 16px; place-items: center; padding: 0 3px; border: 2px solid #fff; border-radius: 999px; background: #d78383; color: #fff; font-size: 8px; font-weight: 800; }
+@keyframes guruActivityFade { from { opacity: 0; } to { opacity: 1; } }
+@media (max-width: 900px) { .guru-announcement-list { grid-template-columns: 1fr; } }
+@media (max-width: 700px) {
+  .guru-bk-activity-page .guru-bk-welcome { align-items: flex-start; flex-direction: column; gap: 13px; }
+  .guru-notification-summary { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+  .guru-notification-stat { min-height: 76px; padding: 12px; }
+  .guru-notification-item { align-items: flex-start; flex-wrap: wrap; padding: 13px; }
+  .guru-notification-copy { flex-basis: calc(100% - 58px); }
+  .guru-notification-copy>b { white-space: normal; }
+  .guru-notification-open-label { margin-left: auto; }
+}
+@media (prefers-reduced-motion: reduce) { .guru-bk-activity-page *, .guru-bk-activity-page *::before, .guru-bk-activity-page *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
