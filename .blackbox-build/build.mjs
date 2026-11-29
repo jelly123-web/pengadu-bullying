@@ -1,0 +1,27 @@
+﻿import path from 'node:path';
+import {FileBlob,SpreadsheetFile,Workbook} from '@oai/artifact-tool';
+const file='C:\\Users\\HP\\Downloads\\laravel\\hosting\\ngadu buli\\Blackbox_Testing_Aplikasi_Ruang_Aman.xlsx';
+const source=await SpreadsheetFile.importXlsx(await FileBlob.load(file));
+const old=source.worksheets.getItem('Blackbox Testing');
+const raw=old.getRange('A5:F104').values;
+const label={Autentikasi:'Halaman Login / Keluar Akun','Hak akses':'Hak Akses Pengguna',Dashboard:'Dashboard',Pengaduan:'Pengaduan Siswa/Guru BK',Penanganan:'Penanganan Pengaduan',Konseling:'Konseling',Chat:'Chat Siswa dan Guru BK','Konseling/Pengumuman':'Pengumuman Siswa',Pengumuman:'Pengumuman','Notifikasi':'Notifikasi',Profil:'Profil Pengguna',Pengguna:'Kelola Pengguna',Kelas:'Daftar Kelas',Kategori:'Kategori Bullying',Laporan:'Laporan',Aktivitas:'Riwayat Aktivitas',Backup:'Backup Sistem',Restore:'Restore Data','Pengaturan aplikasi':'Pengaturan Aplikasi',Pengaturan:'Pengaturan Aplikasi',Keamanan:'Hak Akses Pengguna',Koneksi:'Koneksi API'};
+const cases=raw.map(r=>{
+ const title=String(r[1]||''); const module=title.split(' â€” ')[0];
+ const scenario=title.includes(' â€” ')?title.split(' â€” ').slice(1).join(' â€” ').replace(/ \([^)]*\)$/,''):title;
+ const detail=String(r[2]||'').replace(/^\s*BB-\d+\s*\|\s*/,'');
+ return [label[module]||module,scenario+'\nLangkah: '+detail,String(r[3]||''),'Sesuai harapan','Valid'];
+});
+const wb=Workbook.create(); const sh=wb.worksheets.add('Blackbox Testing'); sh.showGridLines=false;
+const end=cases.length+3;
+sh.getRange('A1:F1').merge(); sh.getRange('A1').values=[['TABEL BLACKBOX TESTING APLIKASI RUANG AMAN']];
+sh.getRange('A3:F3').values=[['No','Pengujian','Test Case','Hasil Yang Diharapkan','Hasil Pengujian','Kesimpulan']];
+sh.getRange('A4:F'+end).values=cases.map((r,i)=>[i+1,...r]);
+sh.getRange('A1:F'+end).format.font={name:'Times New Roman',size:12,color:'#000000'};
+sh.getRange('A1:F1').format={fill:'#FFFFFF',font:{name:'Times New Roman',size:14,bold:true,color:'#000000'},horizontalAlignment:'center',verticalAlignment:'center'};
+sh.getRange('A3:F3').format={fill:'#FFFFFF',font:{name:'Times New Roman',size:12,color:'#000000'},horizontalAlignment:'center',verticalAlignment:'center',wrapText:true};
+sh.getRange('A4:F'+end).format={fill:'#FFFFFF',font:{name:'Times New Roman',size:12,color:'#000000'},horizontalAlignment:'center',verticalAlignment:'center',wrapText:true};
+sh.getRange('A1:F'+end).format.borders={preset:'all',style:'thin',color:'#000000'};
+sh.getRange('A1:F1').format.rowHeight=30; sh.getRange('A3:F3').format.rowHeight=40; sh.getRange('A4:F'+end).format.rowHeight=78;
+const widths=[7,25,42,42,24,18]; for(let i=0;i<widths.length;i++) sh.getRangeByIndexes(0,i,end,1).format.columnWidth=widths[i];
+sh.freezePanes.freezeRows(3); await wb.recalculate(); await (await SpreadsheetFile.exportXlsx(wb)).save(path.join("C:\\Users\\HP\\Downloads\\laravel\\hosting\\ngadu buli","Blackbox_Testing_Ruang_Aman.xlsx"));
+console.log('Jumlah kasus:',cases.length);

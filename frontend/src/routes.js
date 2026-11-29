@@ -1,4 +1,5 @@
 const PAGE_PATHS = {
+  login: '/login',
   overview: '/dashboard',
   reports: '/pengaduan',
   'report-history': '/riwayat-pengaduan',
@@ -42,6 +43,7 @@ PATH_PAGES['EDIT PROFIL'] = 'settings';
 PATH_PAGES['PENGATURAN-APLIKASI'] = 'app-settings';
 PATH_PAGES['RESTORE-DATA'] = 'restore';
 PATH_PAGES['RIWAYAT-AKTIVITAS'] = 'activity-logs';
+PATH_PAGES['RIWAYAT-TRANSAKSI'] = 'report-history';
 PATH_PAGES['INCOMING-REPORTS'] = 'incoming-reports';
 PATH_PAGES.PENANGANAN = 'guru-handling';
 PATH_PAGES.KONSELING = 'counseling';

@@ -120,7 +120,7 @@ function App() {
   const [schoolClasses, setSchoolClasses] = useState([])
   const [restoreItems, setRestoreItems] = useState([])
   const [studentBannerImage, setStudentBannerImage] = useState('')
-  const [appSettings, setAppSettings] = useState({ school_name: 'SMP Harapan Bangsa', bk_email: 'bk@sekolah.sch.id', bk_hours: 'Senin-Jumat, 08.00-15.00', app_name: 'Ruang Aman â€” Ngadu Buli', logo_data_url: '', background_color: '#ffffff', primary_color: '#287a62', sidebar_color: '#ffffff' })
+  const [appSettings, setAppSettings] = useState({ school_name: 'SMP Harapan Bangsa', bk_email: 'bk@sekolah.sch.id', bk_hours: 'Senin-Jumat, 08.00-15.00', app_name: 'Ruang Aman', logo_data_url: '', background_color: '#ffffff', primary_color: '#287a62', sidebar_color: '#ffffff' })
   const [bullyingCategories, setBullyingCategories] = useState([])
   const [notifications, setNotifications] = useState([])
   const [guruNotifications, setGuruNotifications] = useState([])
@@ -196,7 +196,15 @@ function App() {
   }
 
   useEffect(() => {
-    if (!user) return
+    if (!user) {
+      if (page !== 'login') setPage('login')
+      if (window.location.pathname !== pathForPage('login')) window.history.replaceState({ page: 'login' }, '', pathForPage('login'))
+      return
+    }
+    if (page === 'login') {
+      navigateTo('overview', { replace: true })
+      return
+    }
     const currentNav = NAV.find((item) => item.id === page)
     if (currentNav?.roles && !currentNav.roles.includes(user.role)) {
       navigateTo('overview', { replace: true })
@@ -235,8 +243,7 @@ function App() {
   }, [token, user?.role, page, auditPage, request])
 
   useEffect(() => {
-    const label = NAV.find((item) => item.id === page)?.label || (page === 'settings' ? 'Edit Profil' : page === 'app-settings' ? 'Pengaturan Aplikasi' : 'Ruang Aman')
-    document.title = `${label} â€” ${appSettings.app_name || 'Ruang Aman'}`
+    document.title = appSettings.app_name || 'Ruang Aman'
   }, [page, appSettings.app_name])
 
   useEffect(() => {
